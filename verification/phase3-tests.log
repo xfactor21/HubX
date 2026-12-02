@@ -1,0 +1,120 @@
+bun test v1.4.2 (744846f84)
+
+tests/skills.test.ts:
+(pass) curated snapshot > 30 unique skills, every entry passes validation and pins a commit [136.71ms]
+(pass) curated snapshot > REA is pinned to the npm 6.7.0 artifact, not repository main [0.32ms]
+(pass) curated snapshot > excluded and caveated sources [0.41ms]
+(pass) curated snapshot > all skill links are HTTPS and pinned sources point at reviewed repos [1.82ms]
+(pass) curated snapshot > safeRelativePath rejects traversal and Windows-hostile names [0.14ms]
+(pass) curated snapshot > validateEntry catches tampered records [0.35ms]
+(pass) curated snapshot > nodeSatisfies matches the REA engine range [4.15ms]
+(pass) pinned downloads > downloads, verifies and forbids redirects [12.98ms]
+(pass) pinned downloads > hash mismatch with correct size is rejected [0.93ms]
+(pass) pinned downloads > oversize and undersize bodies are rejected [1.55ms]
+(pass) pinned downloads > HTTP errors and transport redirect failures propagate [0.79ms]
+(pass) pinned downloads > tampered snapshot is refused before any request [0.31ms]
+(pass) plan, install, remove > user scope resolves under ~/.claude/skills and Codex under ~/.agents/skills [10.65ms]
+(pass) plan, install, remove > project scope needs a project and refuses symlinks [2.03ms]
+(pass) plan, install, remove > a symlinked destination is blocked even in user scope [1.05ms]
+(pass) plan, install, remove > incompatible host is blocked [0.38ms]
+(pass) plan, install, remove > installs non-executable files atomically, then detects identical copy [8.43ms]
+(pass) plan, install, remove > never overwrites a different folder or one that appears after review [2.62ms]
+(pass) plan, install, remove > refuses unverified data [0.71ms]
+(pass) plan, install, remove > removes only an unchanged folder [4.50ms]
+(pass) archives > Claude ZIP has a single top-level <name>/ folder with SKILL.md [45.81ms]
+(pass) archives > readTar handles pax long paths and records non-regular entries [4.84ms]
+(pass) archives > extractReaSkill rejects a symlinked SKILL.md [0.62ms]
+(pass) archives > real rea-agents 6.7.0 tarball: integrity and all 8 skill files verify [1554.39ms]
+(pass) REA setup controller > requires consent and a known client [2.37ms]
+(pass) REA setup controller > integrity mismatch stops before npx runs setup [4.23ms]
+(pass) REA setup controller > incompatible Node is refused [1.27ms]
+(pass) REA setup controller > preview pins the package through npx-cli with shell-free args; Claude Desktop skips the skill [9.54ms]
+(pass) REA setup controller > apply backs up configs, runs --yes and returns doctor; unrelated config kept [4.92ms]
+(pass) REA setup controller > a target changed after preview blocks apply [1.42ms]
+(pass) REA setup controller > an expired plan blocks apply [1.32ms]
+(pass) REA setup controller > a non-ready upstream result is reported with backup locations [2.25ms]
+(pass) REA setup controller > sanitizeActions rejects external, unknown, outside-home and oversized plans [0.68ms]
+(pass) REA setup controller > helpers: redact, parseJson, summarizeDoctor, childEnv [1.56ms]
+(pass) store imports only valid skill and REA records [1.66ms]
+
+tests/hardware.test.ts:
+(pass) modern NVIDIA uses standard CUDA 13; legacy GTX uses cu126 [0.41ms]
+(pass) each reviewed modern generation is paired with verified compute capability [0.17ms]
+(pass) Windows ARM64 chooses an ARM64 archive, not an x64 archive [0.47ms]
+(pass) manual fallback: AMD vendor alone [1.29ms]
+(pass) manual fallback: Intel vendor alone [0.03ms]
+(pass) manual fallback: multiple NVIDIA adapters [0.01ms]
+(pass) manual fallback: hybrid Intel/NVIDIA
+(pass) manual fallback: unavailable GPU enumeration
+(pass) manual fallback: partial GPU enumeration
+(pass) manual fallback: no GPUs detected
+(pass) manual fallback: unknown public driver
+(pass) manual fallback: WMI driver string
+(pass) manual fallback: old modern driver
+(pass) manual fallback: unknown capability
+(pass) manual fallback: shared/unknown VRAM
+(pass) manual fallback: insufficient VRAM
+(pass) manual fallback: insufficient RAM [0.02ms]
+(pass) manual fallback: unknown RAM
+(pass) manual fallback: insufficient disk
+(pass) manual fallback: unknown disk
+(pass) manual fallback: Linux
+(pass) manual fallback: macOS
+(pass) manual fallback: 32-bit OS
+(pass) manual fallback: unknown architecture
+(pass) manual fallback: unsupported Windows
+(pass) manual fallback: future GPU
+(pass) manual fallback: professional GPU
+(pass) manual fallback: legacy driver too old [0.02ms]
+(pass) resource and driver floors pass at boundary, no guarantee claimed [0.14ms]
+(pass) stale/future rules and unreviewed release require manual verification [0.27ms]
+(pass) nvidia-smi parsing validates types, memory, driver and cc [1.06ms]
+(pass) Windows projection ignores serial, username and truncated AdapterRAM [0.51ms]
+(pass) matching NVIDIA lists never silently merge duplicate or mismatched adapters [0.32ms]
+(pass) Windows native architecture differs from x64 process emulation on ARM [0.06ms]
+(pass) queries have fixed projections without identifying fields or elevation [0.05ms]
+(pass) query output is bounded [77.03ms]
+(pass) query timeout terminates a hanging child [8004.16ms]
+(pass) real local scan reports basic specs and safe fields without requiring GPU [2.06ms]
+
+tests/core.test.ts:
+(pass) catalog has 53 unique complete sequential tools [0.41ms]
+(pass) 20 general packages and nine hardware choices [0.07ms]
+(pass) every catalog entry has dated source provenance and substantive instructions [0.28ms]
+(pass) complete creative suite and explicit Voicebox fork provenance [0.26ms]
+(pass) new source selectors reject other architectures and products [0.63ms]
+(pass) startup checks are opt-in [0.03ms]
+(pass) version-stamped assets select future versions [0.09ms]
+(pass) mixed-product Cline repository selects extension not desktop [0.09ms]
+(pass) missing asset is a visible error, not a silent skip [0.05ms]
+(pass) prerelease/draft releases excluded [0.05ms]
+(pass) ambiguous matches rejected [0.12ms]
+(pass) repository validation > https://github.com/attacker/repo/releases/download/v1/setup.exe [0.05ms]
+(pass) repository validation > https://github.com.evil.test/janhq/jan/releases/download/v1/x [0.01ms]
+(pass) repository validation > http://github.com/janhq/jan/releases/download/v1/x
+(pass) repository validation > https://user:pw@github.com/janhq/jan/releases/download/v1/x [0.91ms]
+(pass) repository validation > unsafe filename [0.06ms]
+(pass) repository validation > invalid checksum [0.06ms]
+(pass) repository validation > invalid size [0.04ms]
+(pass) local URLs accept localhost, ipv6, private LAN [0.28ms]
+(pass) remote, unsafe and credential URLs rejected [0.18ms]
+(pass) byte units use MiB/GiB not mislabeled MB [0.08ms]
+
+tests/downloads.test.ts:
+(pass) streams bytes and verifies published SHA-256 [8.07ms]
+(pass) checksum mismatch preserves prior valid package and cleans partials [1.86ms]
+(pass) wrong size rejected and partial cleaned [1.35ms]
+(pass) unapproved redirect rejected [0.49ms]
+(pass) cancellation cleans temporary file [1.87ms]
+(pass) no digest does not pretend checksum verified [1.71ms]
+
+tests/storage.test.ts:
+(pass) legacy registrations migrate safely [1.10ms]
+(pass) atomic settings round-trip [1.52ms]
+(pass) concurrent writes serialize without lost updates [0.89ms]
+(pass) corrupt settings are preserved for recovery [0.63ms]
+
+ 104 pass
+ 0 fail
+ 946 expect() calls
+Ran 104 tests across 5 files. [12.75s]

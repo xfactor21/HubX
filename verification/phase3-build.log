@@ -1,0 +1,53 @@
+$ turbo build
+• turbo 2.9.18
+
+   • Packages in scope: @hubx/desktop, @template/mobile, @template/web
+   • Running build in 3 packages
+   • Remote caching disabled
+
+@template/web:build: cache miss, executing 943f1c83b7420a4f
+@hubx/desktop:build: cache miss, executing 80cd26f91ab5bb8d
+@template/web:build: $ tsc --noEmit && vite build
+@hubx/desktop:build: $ vite build
+@hubx/desktop:build: vite v5.4.21 building for production...
+@hubx/desktop:build: transforming...
+@hubx/desktop:build: ✓ 1 modules transformed.
+@hubx/desktop:build: rendering chunks...
+@hubx/desktop:build: computing gzip size...
+@hubx/desktop:build: dist/assets/__no-renderer-DoO8kPjk.js  0.06 kB │ gzip: 0.08 kB
+@hubx/desktop:build: ✓ built in 127ms
+@hubx/desktop:build: vite v5.4.21 building for production...
+@hubx/desktop:build: transforming...
+@hubx/desktop:build: ✓ 22 modules transformed.
+@hubx/desktop:build: rendering chunks...
+@hubx/desktop:build: computing gzip size...
+@hubx/desktop:build: dist-electron/main.js  247.21 kB │ gzip: 65.00 kB
+@hubx/desktop:build: ✓ built in 548ms
+@hubx/desktop:build: vite v5.4.21 building for production...
+@hubx/desktop:build: transforming...
+@hubx/desktop:build: ✓ 2 modules transformed.
+@hubx/desktop:build: rendering chunks...
+@hubx/desktop:build: computing gzip size...
+@hubx/desktop:build: dist-electron/preload.mjs  2.15 kB │ gzip: 0.67 kB
+@hubx/desktop:build: ✓ built in 30ms
+@template/web:build: vite v7.3.2 building client environment for production...
+@template/web:build: (node:28380) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+@template/web:build: (Use `node --trace-deprecation ...` to show where the warning was created)
+@template/web:build: transforming...
+@template/web:build: ✓ 125 modules transformed.
+@template/web:build: rendering chunks...
+@template/web:build: computing gzip size...
+@template/web:build: dist/index.html                   0.58 kB │ gzip:   0.37 kB
+@template/web:build: dist/assets/index-Di1CD21H.css   45.59 kB │ gzip:  10.36 kB
+@template/web:build: dist/assets/vendor-Cx0hMvIw.js   60.10 kB │ gzip:  18.93 kB
+@template/web:build: dist/assets/index-DTAhqW7W.js   713.99 kB │ gzip: 203.41 kB
+@template/web:build:
+@template/web:build: (!) Some chunks are larger than 500 kB after minification. Consider:
+@template/web:build: - Using dynamic import() to code-split the application
+@template/web:build: - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+@template/web:build: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+@template/web:build: ✓ built in 2.89s
+
+ Tasks:    2 successful, 2 total
+Cached:    0 cached, 2 total
+  Time:    9.557s

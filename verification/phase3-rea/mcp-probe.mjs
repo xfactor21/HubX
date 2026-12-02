@@ -1,0 +1,13 @@
+import { spawn } from 'node:child_process';
+const [cmd,...args]=process.argv.slice(2);
+const p=spawn(cmd,args,{stdio:['pipe','pipe','pipe'],env:process.env});
+let buf='';const pending=new Map();let id=0;
+p.stdout.on('data',d=>{buf+=d;let i;while((i=buf.indexOf('\n'))>=0){const line=buf.slice(0,i);buf=buf.slice(i+1);try{const m=JSON.parse(line);pending.get(m.id)?.(m);}catch{}}});
+p.stderr.on('data',()=>{});
+const rpc=(method,params)=>new Promise(r=>{const n=++id;pending.set(n,r);p.stdin.write(JSON.stringify({jsonrpc:'2.0',id:n,method,params})+'\n');});
+const t=setTimeout(()=>{console.log(JSON.stringify({error:'timeout'}));p.kill();process.exit(2)},120000);
+const init=await rpc('initialize',{protocolVersion:'2025-06-18',capabilities:{},clientInfo:{name:'hubx-probe',version:'1'}});
+p.stdin.write(JSON.stringify({jsonrpc:'2.0',method:'notifications/initialized'})+'\n');
+let tools=[];let cursor;do{const r=await rpc('tools/list',cursor?{cursor}:{});tools.push(...(r.result?.tools||[]));cursor=r.result?.nextCursor;}while(cursor);
+console.log(JSON.stringify({server:init.result?.serverInfo,protocol:init.result?.protocolVersion,toolCount:tools.length,sample:tools.slice(0,5).map(t=>t.name),hasAnalyzeJs:tools.some(t=>/javascript/i.test(t.name))}));
+clearTimeout(t);p.kill();process.exit(0);

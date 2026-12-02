@@ -21,7 +21,7 @@
     "db:migrate": "turbo db:migrate",
     "db:push": "turbo db:push",
     "internal:kill-port": "lsof -t -i :$(bun --print \"require('./__ports.cjs').website\") | xargs kill -9",
-    "test": "bun test tests",
+    "test": "bun test ./tests",
     "package:win": "bun run scripts/package.ts win",
     "package:linux": "bun run scripts/package.ts linux",
     "verify:links": "bun run scripts/verify-links.ts"

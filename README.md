@@ -6,7 +6,7 @@ HubX is a Windows desktop hub for discovering, organizing, and launching open-so
 
 [Download the latest release](https://github.com/xfactor21/HubX/releases/latest) · [Report an issue](https://github.com/xfactor21/HubX/issues)
 
-## Upgrade branch — Phase 2 preview
+## Upgrade branch — Phase 3 preview
 
 The `upgrade/catalog-skills-mcp` branch expands the catalog to **53 tools**, including all **13 Crafting Apps plus ArtCraft Launcher**, Voicebox, and newer video, music, and speech tools. Every entry has dated release/source provenance and setup instructions. The branch offers **20 general packages and nine manual hardware choices**; these are not automatic installs or updates to your installed software.
 
@@ -14,7 +14,9 @@ Voicebox links to the xfactor21 fork, while its installer is explicitly labeled 
 
 Phase 2 adds an **explicitly consented, read-only desktop hardware scan**. Results stay in window memory and can be forgotten; no scan results are saved or uploaded. Explained ComfyUI candidates use reviewed model/compute-capability, driver, architecture and resource rules. Unknown drivers, AMD/Intel, ambiguous/multiple GPUs and unsupported systems fall back to manual verification. Downloads require a separate confirmation. See [Phase 2 verification](verification/phase2.report/content.md): **69 tests / 637 assertions**, typecheck, lint, production build, browser checks and a real Linux Electron scan passed. Windows behavior was tested with synthetic fixtures, not a real Windows pilot.
 
-This is a tested development preview, **not a new Windows release**. Skills, featured REA integration, and MCP setup remain later phases, pending the next checkpoint approval. The published **3.1.1** downloads remain unchanged.
+Phase 3 adds a separate **30-entry Skills catalog** and featured REA setup. Claude Code and Codex CLI/desktop support Personal and project folders; Claude Desktop uses a ZIP you import yourself. HubX verifies pinned files before writing and does not run scripts from skill text. See [Phase 3 verification](verification/phase3.report/content.md) for tested paths and limits.
+
+This is a development preview, **not a new Windows release**. The separate MCP catalog awaits Phase 3 approval. The published **3.1.1** downloads remain unchanged.
 
 ## What’s inside the published 3.1.1 release
 

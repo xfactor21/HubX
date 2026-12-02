@@ -2,12 +2,11 @@
 
 Approved 18 October 2026. Preserve planet.X branding and navy/cyan/pink styling. Work in `upgrade/catalog-skills-mcp`, with a draft pull request. Deliver a tested preview at the end of each phase and wait for approval before beginning the next.
 
-## Checkpoint status — 24 October 2026
+## Checkpoint status — 2 December 2026
 
-- Phase 1 delivered and approved; Phase 2 work authorized.
-- Phase 2 implementation and verification ready for checkpoint review: 69 tests / 637 assertions, typecheck, lint and production build passed. Browser/UI fixtures and a real Linux Electron scan passed. See [verification](verification/phase2.report/content.md).
-- Real Windows scanning, vendor installation and installer lifecycle remain unverified. No new EXEs, merge or release publication at this checkpoint.
-- Pause before Phase 3 (Skills + featured REA); Phases 4 and 5 remain pending.
+- Phases 1 and 2 delivered and approved. Phase 3 is ready for preview approval: **104 tests / 946 assertions**, typecheck, lint, build, browser and Linux Electron verification passed. See [Phase 3 verification](verification/phase3.report/content.md).
+- REA setup was applied and configuration checked for Codex on Linux; live host discovery, Claude host apply, and real Windows behavior remain unverified.
+- Pause before Phase 4 (separate MCP catalog). No new EXEs, merge or release publication at this checkpoint.
 
 ## Phase 1 — catalog, freshness, and instructions
 
@@ -28,6 +27,8 @@ Show the scan results before selecting a package. Rule-based recommendations mus
 Acceptance: fixture matrix for NVIDIA/AMD/Intel, ARM/x64, multi-GPU, insufficient disk/RAM and failed scans; real Linux scan and Windows pilot if available. Browser clearly reports unavailable native scanning.
 
 ## Phase 3 — Skills and featured REA
+
+**Preview checkpoint:** 30 curated entries, four host filters, scoped installs, Claude Desktop ZIP export, and a featured REA setup flow. Configuration verification is reported separately from live host discovery.
 
 Separate Skills navigation; 30 initially curated entries selected for maintenance, provenance, usefulness, license clarity and installation safety. Display supported hosts explicitly: Claude Code, Claude Desktop, Codex CLI/desktop, and user-global/project scope where actually supported. Claude Desktop skill import is not assumed equivalent to CLI filesystem installation.
 

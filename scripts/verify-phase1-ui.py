@@ -1,11 +1,13 @@
 """Phase 1 UI checks; network package checks are audited separately."""
 import asyncio
 import json
+import os
 from pathlib import Path
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'verification'
+OUT = Path(os.environ.get('HUBX_VERIFY_OUT', str(ROOT / 'verification')))
+OUT.mkdir(parents=True, exist_ok=True)
 
 
 async def verify(page, native):
@@ -40,7 +42,8 @@ async def verify(page, native):
         assert await dialog.get_attribute('aria-labelledby') == 'modal-title'
         assert await dialog.locator('.catalog-guide').is_visible()
         assert await dialog.locator('.catalog-guide ol li').count() >= 3
-        assert '2026-10-18' in await dialog.locator('.catalog-guide').inner_text()
+        # Phase 2 re-reviewed ComfyUI on 2026-10-23 for the hardware rules; every other guide keeps its Phase 1 date.
+        assert ('2026-10-23' if title == 'ComfyUI' else '2026-10-18') in await dialog.locator('.catalog-guide').inner_text()
         if title == 'WordCraft':
             assert 'v0.8.0' in await dialog.inner_text()
             await page.screenshot(path=str(OUT / f'phase1-{name}-wordcraft.png'))
@@ -79,11 +82,11 @@ async def verify(page, native):
     await page.get_by_role('button', name='Packages & updates', exact=True).click()
     assert await page.locator('.payload-row').count() == 20
     await page.get_by_role('button', name='Hardware packages', exact=True).click()
-    assert await page.locator('.payload-row').count() == 8
+    assert await page.locator('.payload-row').count() == 9
     await page.keyboard.press('Escape')
     result = {'native': native, 'cards': 53, 'filters': 10, 'videoCards': 6,
               'creativeSuiteCards': 14, 'guidesRendered': len(titles), 'generalPackages': 20,
-              'hardwareChoices': 8, 'registrationPersistence': True, 'settingsPersistence': True,
+              'hardwareChoices': 9, 'registrationPersistence': True, 'settingsPersistence': True,
               'escapeAndDialogLabels': True, 'rendererErrors': errors}
     if native:
         result['unapprovedLink'] = await page.evaluate("window.hubx.openOfficial('https://evil.test/')")

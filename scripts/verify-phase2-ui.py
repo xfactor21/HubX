@@ -1,11 +1,14 @@
 """Phase 2 real native scan + isolated synthetic Windows UI fixtures."""
 import asyncio
 import json
+import os
+from datetime import datetime
 from pathlib import Path
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'verification'
+OUT = Path(os.environ.get('HUBX_VERIFY_OUT', str(ROOT / 'verification')))
+OUT.mkdir(parents=True, exist_ok=True)
 GIB = 1024 ** 3
 
 
@@ -50,6 +53,13 @@ async def mock_context(browser, report, version='v0.42.1', failed=False):
       };
     })();''')
     return context
+
+
+async def fixture_page(context):
+    # Keep fixtures inside the policy review window regardless of when CI runs.
+    page = await context.new_page()
+    await page.clock.set_fixed_time(datetime.fromisoformat('2026-10-24T12:00:00+00:00'))
+    return page
 
 
 async def verify_browser(browser):
@@ -98,7 +108,7 @@ async def verify_fixtures(browser):
              'arm64': fixture(arch='arm64'), 'unknown-driver': fixture({'name': 'NVIDIA GeForce RTX 4090', 'vendor': 'NVIDIA', 'vramBytes': 24 * GIB, 'driver': None, 'driverSource': 'unknown', 'computeCapability': 8.9})}
     for name, report in cases.items():
         context = await mock_context(browser, report)
-        page = await context.new_page()
+        page = await fixture_page(context)
         errors = []
         page.on('pageerror', lambda e: errors.append(str(e)))
         await page.goto('http://localhost:4200')
@@ -144,7 +154,7 @@ async def verify_fixtures(browser):
         results[name] = {'consentGate': True, 'noAutomaticCheckOrDownload': True, 'forgetResults': True, 'rendererErrors': errors}
         await context.close()
     context = await mock_context(browser, fixture(), failed=True)
-    page = await context.new_page()
+    page = await fixture_page(context)
     await page.goto('http://localhost:4200')
     await ready(page)
     await consent_scan(page)
@@ -153,7 +163,7 @@ async def verify_fixtures(browser):
     results['failed-scan'] = {'visibleError': True, 'noFabricatedReport': True}
     await context.close()
     context = await mock_context(browser, fixture(), version='v9.0.0')
-    page = await context.new_page()
+    page = await fixture_page(context)
     await page.goto('http://localhost:4200')
     await ready(page)
     await consent_scan(page)

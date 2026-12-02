@@ -9,6 +9,8 @@ import { tools } from '../../../hubx-core/catalog';
 import { sources, resolveSource, validLocalUrl, type Offer } from '../../../hubx-core/releases';
 import { hardwareEvidence } from '../../../hubx-core/hardware';
 import { scanHardware } from './hardware';
+import { registerSkillHandlers } from './skills-ipc';
+import { allSkillLinks } from '../../../hubx-core/skills';
 
 export async function registerIpcHandlers(getWindow:()=>BrowserWindow|null) {
   const root=process.env.HUBX_TEST_DATA || path.join(app.getPath('appData'),'Open Source Hub');
@@ -53,7 +55,7 @@ export async function registerIpcHandlers(getWindow:()=>BrowserWindow|null) {
   });
   handle('hub:official',async(url:string)=>{
     // Exact catalog/release-page allowlist, not an arbitrary HTTP(S) escape hatch.
-    const allowed=new Set([...tools.flatMap(t=>[t.sourceUrl,t.setupUrl,...t.downloads.map(d=>d.url)]),...sources.map(s=>`https://github.com/${s.repo}/releases`),...hardwareEvidence.map(s=>s.url)]);
+    const allowed=new Set([...tools.flatMap(t=>[t.sourceUrl,t.setupUrl,...t.downloads.map(d=>d.url)]),...sources.map(s=>`https://github.com/${s.repo}/releases`),...hardwareEvidence.map(s=>s.url),...allSkillLinks()]);
     if(!allowed.has(url)) throw new Error('Not an approved official project link.');
     await shell.openExternal(url);return {ok:true};
   });
@@ -92,5 +94,6 @@ export async function registerIpcHandlers(getWindow:()=>BrowserWindow|null) {
     // Opening may execute a vendor installer; this handler is only invoked by explicit user action.
     const error=await shell.openPath(file);if(error)throw new Error(error);return {ok:true,message:'Package opened. Follow the vendor setup instructions.'};
   });
+  registerSkillHandlers(handle,store,root,getWindow);
   app.on('before-quit',()=>{for(const c of active.values())c.abort();});
 }
