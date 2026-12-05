@@ -1,0 +1,17 @@
+$ turbo typecheck
+• turbo 2.9.18
+
+   • Packages in scope: @hubx/desktop, @template/mobile, @template/web
+   • Running typecheck in 3 packages
+   • Remote caching disabled
+
+@template/web:typecheck: cache miss, executing b4088626734646bb
+@hubx/desktop:typecheck: cache hit, replaying logs ab0cb730404d50c2
+@hubx/desktop:typecheck: $ tsc --noEmit
+@template/web:typecheck: $ tsc --noEmit
+@template/mobile:typecheck: cache miss, executing 73be656fd5a5729a
+@template/mobile:typecheck: $ tsc --noEmit
+
+ Tasks:    3 successful, 3 total
+Cached:    1 cached, 3 total
+  Time:    977ms

@@ -1,0 +1,4 @@
+$ runkit lint
+Checked 19 files in 77ms. No violations found.
+Found 0 warnings and 0 errors.
+Finished in 457ms on 88 files with 152 rules using 2 threads.

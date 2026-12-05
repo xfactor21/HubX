@@ -1,0 +1,172 @@
+[
+  {
+    "url": "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server",
+    "status": 200,
+    "final": "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/mcp",
+    "status": 200,
+    "final": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "url": "https://developers.asana.com/docs/connecting-mcp-clients-to-asanas-v2-server",
+    "status": 200,
+    "final": "https://developers.asana.com/docs/connecting-mcp-clients-to-asanas-v2-server"
+  },
+  {
+    "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "status": 200,
+    "final": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+  },
+  {
+    "url": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/",
+    "status": 200,
+    "final": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
+  },
+  {
+    "url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+    "status": 200,
+    "final": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/"
+  },
+  {
+    "url": "https://developers.google.com/knowledge/mcp",
+    "status": 200,
+    "final": "https://developers.google.com/knowledge/mcp"
+  },
+  {
+    "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+    "status": 200,
+    "final": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+  },
+  {
+    "url": "https://developers.openai.com/codex/mcp/",
+    "status": 200,
+    "final": "https://learn.chatgpt.com/docs/extend/mcp?surface=cli"
+  },
+  {
+    "url": "https://docs.docker.com/docker-hub/mcp-server/",
+    "status": 200,
+    "final": "https://docs.docker.com/docker-hub/mcp-server/"
+  },
+  {
+    "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/",
+    "status": 200,
+    "final": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+  },
+  {
+    "url": "https://docs.sentry.io/product/sentry-mcp/",
+    "status": 200,
+    "final": "https://mcp.sentry.dev/"
+  },
+  {
+    "url": "https://docs.stripe.com/mcp",
+    "status": 200,
+    "final": "https://docs.stripe.com/mcp"
+  },
+  {
+    "url": "https://github.com/github/github-mcp-server",
+    "status": 200,
+    "final": "https://github.com/github/github-mcp-server"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+    "status": 200,
+    "final": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "status": 200,
+    "final": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "status": 200,
+    "final": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "status": 200,
+    "final": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+  },
+  {
+    "url": "https://github.com/morluto/rea",
+    "status": 200,
+    "final": "https://github.com/morluto/rea"
+  },
+  {
+    "url": "https://github.com/upstash/context7",
+    "status": 200,
+    "final": "https://github.com/upstash/context7"
+  },
+  {
+    "url": "https://github.com/xfactor21/voicebox",
+    "status": 200,
+    "final": "https://github.com/xfactor21/voicebox"
+  },
+  {
+    "url": "https://huggingface.co/docs/hub/en/agents-mcp",
+    "status": 200,
+    "final": "https://huggingface.co/docs/hub/en/agents-mcp"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/training/support/mcp-developer-reference",
+    "status": 200,
+    "final": "https://learn.microsoft.com/en-us/training/support/mcp-developer-reference"
+  },
+  {
+    "url": "https://linear.app/docs/mcp",
+    "status": 200,
+    "final": "https://linear.app/docs/mcp"
+  },
+  {
+    "url": "https://neon.com/docs/ai/neon-mcp-server",
+    "status": 200,
+    "final": "https://neon.com/docs/ai/neon-mcp-server"
+  },
+  {
+    "url": "https://pypi.org/project/mcp-server-git/",
+    "status": 200,
+    "final": "https://pypi.org/project/mcp-server-git/"
+  },
+  {
+    "url": "https://pypi.org/project/mcp-server-time/",
+    "status": 200,
+    "final": "https://pypi.org/project/mcp-server-time/"
+  },
+  {
+    "url": "https://shopify.dev/docs/api/ai-toolkit",
+    "status": 200,
+    "final": "https://shopify.dev/docs/api/ai-toolkit"
+  },
+  {
+    "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+    "status": 200,
+    "final": "https://supabase.com/docs/guides/ai-tools/mcp"
+  },
+  {
+    "url": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
+    "status": 200,
+    "final": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/"
+  },
+  {
+    "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop",
+    "status": 200,
+    "final": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop"
+  },
+  {
+    "url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+    "status": 200,
+    "final": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+  },
+  {
+    "url": "https://ui.shadcn.com/docs/mcp",
+    "status": 200,
+    "final": "https://ui.shadcn.com/docs/mcp"
+  },
+  {
+    "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+    "status": 200,
+    "final": "https://vercel.com/docs/agent-resources/vercel-mcp"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "client": "codex",
+  "originals": [
+    "~/.codex/config.toml"
+  ],
+  "backups": [
+    "<hubx-data>/rea-backups/2026-11-03T02-18-45-210Z-codex/0-config.toml"
+  ]
+}

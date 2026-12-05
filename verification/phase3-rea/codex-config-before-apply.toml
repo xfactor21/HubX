@@ -1,0 +1,6 @@
+# user-owned config: HubX must preserve this
+model = "gpt-5-codex"
+
+[mcp_servers.unrelated]
+command = "echo"
+args = ["keep-me"]

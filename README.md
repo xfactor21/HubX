@@ -6,7 +6,21 @@ HubX is a Windows desktop hub for discovering, organizing, and launching open-so
 
 [Download the latest release](https://github.com/xfactor21/HubX/releases/latest) · [Report an issue](https://github.com/xfactor21/HubX/issues)
 
-## What’s inside
+## Upgrade branch — Phase 4 preview
+
+The `upgrade/catalog-skills-mcp` branch expands the catalog to **53 tools**, including all **13 Crafting Apps plus ArtCraft Launcher**, Voicebox, and newer video, music, and speech tools. Every entry has dated release/source provenance and setup instructions. The branch offers **20 general packages and nine manual hardware choices**; these are not automatic installs or updates to your installed software.
+
+Voicebox links to the xfactor21 fork, while its installer is explicitly labeled as an upstream build—not a fork binary. Older projects remain available with maintenance notices. See the [upgrade plan](UPGRADE-PLAN.md) and [Phase 1 verification](verification/phase1.report/content.md).
+
+Phase 2 adds an **explicitly consented, read-only desktop hardware scan**. Results stay in window memory and can be forgotten; no scan results are saved or uploaded. Explained ComfyUI candidates use reviewed model/compute-capability, driver, architecture and resource rules. Unknown drivers, AMD/Intel, ambiguous/multiple GPUs and unsupported systems fall back to manual verification. Downloads require a separate confirmation. See [Phase 2 verification](verification/phase2.report/content.md): **69 tests / 637 assertions**, typecheck, lint, production build, browser checks and a real Linux Electron scan passed. Windows behavior was tested with synthetic fixtures, not a real Windows pilot.
+
+Phase 3 adds a separate **30-entry Skills catalog** and featured REA setup. Claude Code and Codex CLI/desktop support Personal and project folders; Claude Desktop uses a ZIP you import yourself. HubX verifies pinned files before writing and does not run scripts from skill text. See [Phase 3 verification](verification/phase3.report/content.md) for tested paths and limits.
+
+Phase 4 adds a separate **30-entry MCP catalog** with server permissions, account requirements, and host guides. The Linux desktop preview can review, write and undo connections for five fixed hosted endpoints in Codex or Claude Code. The browser, Windows, and macOS are guide-only for MCP. Writing a config does not connect to the server. See [Phase 4 verification](verification/phase4.report/content.md).
+
+This is a development preview, **not a new Windows release**. The published **3.1.1** downloads remain unchanged.
+
+## What’s inside the published 3.1.1 release
 
 - **32-project catalog:** search and filter across nine categories.
 - **Local launch targets:** register an executable or a local service URL and open it from HubX.

@@ -1,0 +1,76 @@
+{
+  "installs": [
+    {
+      "target": "Claude Code",
+      "scope": "Personal (this OS user)",
+      "destination": "~/.claude/skills/frontend-design",
+      "verifiedFiles": 2
+    },
+    {
+      "target": "Codex CLI + Codex desktop",
+      "scope": "Personal (this OS user)",
+      "destination": "~/.agents/skills/frontend-design",
+      "verifiedFiles": 2
+    },
+    {
+      "target": "Claude Code",
+      "scope": "Project folder",
+      "destination": "<project>/.claude/skills/frontend-design",
+      "verifiedFiles": 2
+    },
+    {
+      "target": "Codex CLI + Codex desktop",
+      "scope": "Project folder",
+      "destination": "<project>/.agents/skills/frontend-design",
+      "verifiedFiles": 2
+    }
+  ],
+  "codexOnlySkill": {
+    "destination": "~/.agents/skills/writing-plans",
+    "verifiedFiles": 4
+  },
+  "zip": {
+    "file": "frontend-design.zip",
+    "entries": [
+      "frontend-design/LICENSE.txt",
+      "frontend-design/SKILL.md"
+    ]
+  },
+  "removedManagedFolder": true,
+  "native": true,
+  "platform": "linux",
+  "isolatedHome": true,
+  "invalidRequestRejected": true,
+  "unconsentedReaPreviewRejected": true,
+  "conflictNotOverwritten": true,
+  "rea": {
+    "client": "codex",
+    "dryRunLeftConfigUnchanged": true,
+    "unrelatedCodexConfigPreserved": true,
+    "reaRegistered": true,
+    "hubxBackups": 1,
+    "backupsOwnerOnly": true,
+    "skillFolder": "~/.agents/skills/reverse-engineer-anything",
+    "doctorConfigurationAligned": true,
+    "liveToolsInHost": "not verified (requires host restart + binary_session)",
+    "zipEntries": 8
+  },
+  "unrelatedClaudeSettingsPreserved": true,
+  "nativeDialogsAnswered": {
+    "open": 1,
+    "save": 2
+  },
+  "toasts": [
+    "Saved locally.\u00d7",
+    "Installed 2 SHA-256-verified files to ~/.claude/skills/frontend-design. No scripts were run. Restart or reload the host, then confirm the skill appears there.\u00d7",
+    "Installed 2 SHA-256-verified files to ~/.agents/skills/frontend-design. No scripts were run. Restart or reload the host, then confirm the skill appears there.\u00d7",
+    "Installed 2 SHA-256-verified files to <project>/.claude/skills/frontend-design. No scripts were run. Restart or reload the host, then confirm the skill appears there.\u00d7",
+    "Installed 2 SHA-256-verified files to <project>/.agents/skills/frontend-design. No scripts were run. Restart or reload the host, then confirm the skill appears there.\u00d7",
+    "Installed 4 SHA-256-verified files to ~/.agents/skills/writing-plans. No scripts were run. Restart or reload the host, then confirm the skill appears there.\u00d7",
+    "Saved frontend-design.zip (2 verified files, top-level frontend-design/). Upload it yourself in Claude: Customize \u203a Skills. HubX did not upload anything.\u00d7",
+    "Removed the unchanged HubX-installed folder.\u00d7",
+    "REA setup applied. Restart the host app, then confirm the REA tools in a new session.\u00d7",
+    "Saved reverse-engineer-anything.zip (8 verified files, top-level reverse-engineer-anything/). Upload it yourself in Claude: Customize \u203a Skills. HubX did not upload anything.\u00d7"
+  ],
+  "rendererErrors": []
+}
