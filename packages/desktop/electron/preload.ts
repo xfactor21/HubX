@@ -16,6 +16,9 @@ contextBridge.exposeInMainWorld("electronAPI", {
   onDeepLink: managedAuth.onDeepLink,
 });
 contextBridge.exposeInMainWorld("hubx", {
+ mcpReview:(id:string,host:string)=>ipcRenderer.invoke('mcp:review',id,host),
+ mcpApply:(token:string,consent:boolean)=>ipcRenderer.invoke('mcp:apply',token,consent),
+ mcpUndo:(token:string,consent:boolean)=>ipcRenderer.invoke('mcp:undo',token,consent),
  getState:()=>ipcRenderer.invoke('hub:state'),
  scanHardware:(consent:boolean)=>ipcRenderer.invoke('hub:hardware',consent),
  saveSettings:(s:unknown)=>ipcRenderer.invoke('hub:settings',s),

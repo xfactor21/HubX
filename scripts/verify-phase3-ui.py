@@ -17,7 +17,8 @@ from pathlib import Path
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'verification'
+OUT = Path(os.environ.get('HUBX_VERIFY_OUT', str(ROOT / 'verification')))
+OUT.mkdir(parents=True, exist_ok=True)
 WEB = 'http://localhost:4200'
 SNAPSHOT = json.loads(subprocess.check_output(['bun', '-e', "import {skills} from './hubx-core/skills'; console.log(JSON.stringify(skills))"], cwd=ROOT))
 BY_NAME = {s['name']: s for s in SNAPSHOT}
@@ -297,4 +298,5 @@ async def main():
             print(json.dumps(native, indent=2))
 
 
-asyncio.run(main())
+if __name__ == '__main__':
+    asyncio.run(main())

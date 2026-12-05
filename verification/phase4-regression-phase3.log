@@ -1,0 +1,13 @@
+{
+  "toolCards": 53,
+  "skillCards": 30,
+  "hosts": 4,
+  "codexCliFilter": 30,
+  "claudeDesktopFilter": 13,
+  "browserWritesDisabled": true,
+  "codexOnlySkillTargets": [
+    "Codex CLI + Codex desktop"
+  ],
+  "mobile390NoOverflow": true,
+  "rendererErrors": []
+}

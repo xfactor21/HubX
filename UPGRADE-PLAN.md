@@ -1,12 +1,13 @@
- # HubX upgrade plan
+# HubX upgrade plan
 
 Approved 18 October 2026. Preserve planet.X branding and navy/cyan/pink styling. Work in `upgrade/catalog-skills-mcp`, with a draft pull request. Deliver a tested preview at the end of each phase and wait for approval before beginning the next.
 
-## Checkpoint status — 2 December 2026
+## Checkpoint status — 5 December 2026
 
-- Phases 1 and 2 delivered and approved. Phase 3 is ready for preview approval: **104 tests / 946 assertions**, typecheck, lint, build, browser and Linux Electron verification passed. See [Phase 3 verification](verification/phase3.report/content.md).
-- REA setup was applied and configuration checked for Codex on Linux; live host discovery, Claude host apply, and real Windows behavior remain unverified.
-- Pause before Phase 4 (separate MCP catalog). No new EXEs, merge or release publication at this checkpoint.
+- Phases 1–3 approved. [Phase 4](verification/phase4.report/content.md) is ready for review: **131 tests / 1,339 assertions**, lint, typecheck, build, browser and Linux Electron checks passed.
+- Five fixed hosted endpoints support reviewed local configuration writes and safe undo in Linux Electron. Other paths are guide-only. Live discovery, OAuth and real Windows/macOS writes are unverified.
+- The draft PR still points to Phase 2 because GitHub returned HTTP 401. The incremental Git bundle includes Phases 3 and 4.
+- Pause before Phase 5. No EXEs built, release published, or changes merged at this checkpoint.
 
 ## Phase 1 — catalog, freshness, and instructions
 

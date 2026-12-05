@@ -1,0 +1,49 @@
+{
+  "browser": {
+    "toolCards": 53,
+    "skillCards": 30,
+    "mcpDetailsChecked": 30,
+    "transportCounts": {
+      "hosted": 18,
+      "local": 2,
+      "stdio": 10
+    },
+    "hostFilterCounts": {
+      "codex-cli": 30,
+      "codex-desktop": 30,
+      "claude-code": 30,
+      "claude-desktop": 25
+    },
+    "browserGuideOnly": true,
+    "reusedRoutes": [
+      "rea",
+      "voicebox"
+    ],
+    "mobile390NoOverflow": true,
+    "rendererErrors": []
+  },
+  "native": {
+    "configWriteAndUndo": [
+      "codex-cli",
+      "claude-code"
+    ],
+    "codexDesktopSharedProfile": true,
+    "confirmationDefaultCancelAndCancelNoWrite": true,
+    "missingConsentRejected": true,
+    "nonReviewedIpcRejected": true,
+    "exactByteRestore": true,
+    "laterEditsBlockUndo": true,
+    "reviewExcludesPriorSettings": true,
+    "backupModes": [
+      "0700",
+      "0600"
+    ],
+    "nativeFixtureDialogs": {
+      "response": 1,
+      "confirmations": 6,
+      "folders": 3
+    },
+    "hostRuntimeVerified": false,
+    "rendererErrors": []
+  }
+}

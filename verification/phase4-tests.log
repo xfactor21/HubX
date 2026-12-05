@@ -1,0 +1,153 @@
+bun test v1.4.2 (744846f84)
+
+tests/skills.test.ts:
+(pass) curated snapshot > 30 unique skills, every entry passes validation and pins a commit [7.02ms]
+(pass) curated snapshot > REA is pinned to the npm 6.7.0 artifact, not repository main [0.17ms]
+(pass) curated snapshot > excluded and caveated sources [0.64ms]
+(pass) curated snapshot > all skill links are HTTPS and pinned sources point at reviewed repos [0.42ms]
+(pass) curated snapshot > safeRelativePath rejects traversal and Windows-hostile names [0.15ms]
+(pass) curated snapshot > validateEntry catches tampered records [0.46ms]
+(pass) curated snapshot > nodeSatisfies matches the REA engine range [0.33ms]
+(pass) pinned downloads > downloads, verifies and forbids redirects [9.85ms]
+(pass) pinned downloads > hash mismatch with correct size is rejected [0.48ms]
+(pass) pinned downloads > oversize and undersize bodies are rejected [1.49ms]
+(pass) pinned downloads > HTTP errors and transport redirect failures propagate [0.70ms]
+(pass) pinned downloads > tampered snapshot is refused before any request [0.13ms]
+(pass) plan, install, remove > user scope resolves under ~/.claude/skills and Codex under ~/.agents/skills [1.89ms]
+(pass) plan, install, remove > project scope needs a project and refuses symlinks [1.21ms]
+(pass) plan, install, remove > a symlinked destination is blocked even in user scope [0.73ms]
+(pass) plan, install, remove > incompatible host is blocked [0.35ms]
+(pass) plan, install, remove > installs non-executable files atomically, then detects identical copy [3.44ms]
+(pass) plan, install, remove > never overwrites a different folder or one that appears after review [1.69ms]
+(pass) plan, install, remove > refuses unverified data [0.54ms]
+(pass) plan, install, remove > removes only an unchanged folder [2.67ms]
+(pass) archives > Claude ZIP has a single top-level <name>/ folder with SKILL.md [35.89ms]
+(pass) archives > readTar handles pax long paths and records non-regular entries [4.75ms]
+(pass) archives > extractReaSkill rejects a symlinked SKILL.md [0.26ms]
+(pass) archives > real rea-agents 6.7.0 tarball: integrity and all 8 skill files verify [588.35ms]
+(pass) REA setup controller > requires consent and a known client [2.06ms]
+(pass) REA setup controller > integrity mismatch stops before npx runs setup [2.00ms]
+(pass) REA setup controller > incompatible Node is refused [0.87ms]
+(pass) REA setup controller > preview pins the package through npx-cli with shell-free args; Claude Desktop skips the skill [5.41ms]
+(pass) REA setup controller > apply backs up configs, runs --yes and returns doctor; unrelated config kept [3.33ms]
+(pass) REA setup controller > a target changed after preview blocks apply [1.25ms]
+(pass) REA setup controller > an expired plan blocks apply [1.11ms]
+(pass) REA setup controller > a non-ready upstream result is reported with backup locations [1.43ms]
+(pass) REA setup controller > sanitizeActions rejects external, unknown, outside-home and oversized plans [0.55ms]
+(pass) REA setup controller > helpers: redact, parseJson, summarizeDoctor, childEnv [0.44ms]
+(pass) store imports only valid skill and REA records [1.24ms]
+
+tests/hardware.test.ts:
+(pass) modern NVIDIA uses standard CUDA 13; legacy GTX uses cu126 [0.38ms]
+(pass) each reviewed modern generation is paired with verified compute capability [0.10ms]
+(pass) Windows ARM64 chooses an ARM64 archive, not an x64 archive [0.46ms]
+(pass) manual fallback: AMD vendor alone [0.04ms]
+(pass) manual fallback: Intel vendor alone
+(pass) manual fallback: multiple NVIDIA adapters
+(pass) manual fallback: hybrid Intel/NVIDIA
+(pass) manual fallback: unavailable GPU enumeration
+(pass) manual fallback: partial GPU enumeration
+(pass) manual fallback: no GPUs detected
+(pass) manual fallback: unknown public driver
+(pass) manual fallback: WMI driver string
+(pass) manual fallback: old modern driver
+(pass) manual fallback: unknown capability
+(pass) manual fallback: shared/unknown VRAM
+(pass) manual fallback: insufficient VRAM
+(pass) manual fallback: insufficient RAM
+(pass) manual fallback: unknown RAM
+(pass) manual fallback: insufficient disk
+(pass) manual fallback: unknown disk
+(pass) manual fallback: Linux
+(pass) manual fallback: macOS
+(pass) manual fallback: 32-bit OS
+(pass) manual fallback: unknown architecture
+(pass) manual fallback: unsupported Windows
+(pass) manual fallback: future GPU
+(pass) manual fallback: professional GPU
+(pass) manual fallback: legacy driver too old
+(pass) resource and driver floors pass at boundary, no guarantee claimed [0.08ms]
+(pass) stale/future rules and unreviewed release require manual verification [0.10ms]
+(pass) nvidia-smi parsing validates types, memory, driver and cc [0.58ms]
+(pass) Windows projection ignores serial, username and truncated AdapterRAM [0.57ms]
+(pass) matching NVIDIA lists never silently merge duplicate or mismatched adapters [0.31ms]
+(pass) Windows native architecture differs from x64 process emulation on ARM [0.09ms]
+(pass) queries have fixed projections without identifying fields or elevation [0.06ms]
+(pass) query output is bounded [20.55ms]
+(pass) query timeout terminates a hanging child [8004.65ms]
+(pass) real local scan reports basic specs and safe fields without requiring GPU [3.29ms]
+
+tests/core.test.ts:
+(pass) catalog has 53 unique complete sequential tools [0.39ms]
+(pass) 20 general packages and nine hardware choices [0.09ms]
+(pass) every catalog entry has dated source provenance and substantive instructions [0.37ms]
+(pass) complete creative suite and explicit Voicebox fork provenance [0.24ms]
+(pass) new source selectors reject other architectures and products [0.61ms]
+(pass) startup checks are opt-in [0.04ms]
+(pass) version-stamped assets select future versions [0.10ms]
+(pass) mixed-product Cline repository selects extension not desktop [0.09ms]
+(pass) missing asset is a visible error, not a silent skip [0.04ms]
+(pass) prerelease/draft releases excluded [0.04ms]
+(pass) ambiguous matches rejected [0.14ms]
+(pass) repository validation > https://github.com/attacker/repo/releases/download/v1/setup.exe [0.05ms]
+(pass) repository validation > https://github.com.evil.test/janhq/jan/releases/download/v1/x
+(pass) repository validation > http://github.com/janhq/jan/releases/download/v1/x
+(pass) repository validation > https://user:pw@github.com/janhq/jan/releases/download/v1/x
+(pass) repository validation > unsafe filename [0.03ms]
+(pass) repository validation > invalid checksum [0.05ms]
+(pass) repository validation > invalid size [0.05ms]
+(pass) local URLs accept localhost, ipv6, private LAN [0.29ms]
+(pass) remote, unsafe and credential URLs rejected [0.10ms]
+(pass) byte units use MiB/GiB not mislabeled MB [0.06ms]
+
+tests/downloads.test.ts:
+(pass) streams bytes and verifies published SHA-256 [11.93ms]
+(pass) checksum mismatch preserves prior valid package and cleans partials [3.35ms]
+(pass) wrong size rejected and partial cleaned [2.23ms]
+(pass) unapproved redirect rejected [0.66ms]
+(pass) cancellation cleans temporary file [2.50ms]
+(pass) no digest does not pretend checksum verified [3.02ms]
+
+tests/storage.test.ts:
+(pass) legacy registrations migrate safely [1.32ms]
+(pass) atomic settings round-trip [3.18ms]
+(pass) concurrent writes serialize without lost updates [1.29ms]
+(pass) corrupt settings are preserved for recovery [1.06ms]
+
+tests/mcp.test.ts:
+(pass) MCP catalog and formats > 30 unique records, precise transports, credentials, licenses, host ownership [0.92ms]
+(pass) MCP catalog and formats > unsupported hosts, raw endpoint, object or command requests cannot configure [0.60ms]
+(pass) MCP catalog and formats > strict JSON inserts one property without rewriting unrelated bytes including CRLF [4.44ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: {"mcpServers":[]} [0.17ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: [] [0.03ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: { "a":1, "\u0061":2 } [0.49ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: {"other":{"key":0,"key":1}} [0.36ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: {"mcpServers":{},} [0.42ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: { /* hi */ } [0.09ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON: {} {} [0.02ms]
+(pass) MCP catalog and formats > refuses malformed or ambiguous JSON:  [0.01ms]
+(pass) MCP catalog and formats > TOML keeps comments, CRLF, large integers, other servers and literals [2.22ms]
+(pass) MCP catalog and formats > refuses ambiguous TOML: x = "not closed [0.73ms]
+(pass) MCP catalog and formats > refuses ambiguous TOML: mcp_servers = 5 [0.05ms]
+(pass) MCP catalog and formats > refuses ambiguous TOML: mcp_servers = {} [0.39ms]
+(pass) MCP catalog and formats > refuses ambiguous TOML: [[mcp_servers]]
+url="x" [0.05ms]
+(pass) MCP catalog and formats > refuses ambiguous TOML: a=0
+a=1 [0.07ms]
+(pass) MCP catalog and formats > refuses ambiguous TOML: mcp_servers.other = {command="test"}
+[mcp_servers]
+ [0.06ms]
+(pass) MCP native transaction > review read-only; apply backs up exact bytes privately; restart-safe undo [17.58ms]
+(pass) MCP native transaction > a new Claude project file is explicit, then removed only on unchanged undo [8.29ms]
+(pass) MCP native transaction > token is single-use, short-lived and scoped to latest review + operation [2.20ms]
+(pass) MCP native transaction > stale review blocks changes even when bytes change during native confirmation [1.29ms]
+(pass) MCP native transaction > user-owned collisions and edited files are never overwritten; undo rechecks bytes [8.50ms]
+(pass) MCP native transaction > multiple HubX changes can be reverted safely in reverse order [21.92ms]
+(pass) MCP native transaction > oversized, invalid UTF-8 and hardlinked target files are rejected [3.58ms]
+(pass) MCP native transaction > symlinked target, ancestor and non-private backup paths are rejected [3.95ms]
+(pass) MCP native transaction > operations serialize and reject a tampered backup without exposing its contents [10.11ms]
+
+ 131 pass
+ 0 fail
+ 1339 expect() calls
+Ran 131 tests across 6 files. [8.91s]

@@ -10,7 +10,7 @@ import { installKey, skillById, supportsZip, zipFiles, type InstallTarget, type 
 
 type Handle = (channel: string, fn: (...args: any[]) => any) => void;
 
-export function registerSkillHandlers(handle: Handle, store: Store, root: string, getWindow: () => BrowserWindow | null) {
+export function registerSkillHandlers(handle: Handle, store: Store, root: string, getWindow: () => BrowserWindow | null, configWrite: <T>(fn: () => Promise<T>) => Promise<T>) {
   // Test-only isolation: HUBX_TEST_HOME redirects every host profile path to a disposable folder.
   const testHome = process.env.HUBX_TEST_HOME && path.isAbsolute(process.env.HUBX_TEST_HOME) ? process.env.HUBX_TEST_HOME : null;
   const home = testHome ?? os.homedir();
@@ -64,10 +64,10 @@ export function registerSkillHandlers(handle: Handle, store: Store, root: string
   }));
   handle('rea:prereqs', async () => ({ ok: true, prereqs: await rea.prereqs() }));
   handle('rea:preview', async (client: unknown, consent: unknown) => ({ ok: true, plan: await rea.preview(client, consent) }));
-  handle('rea:apply', async (planId: unknown) => {
+  handle('rea:apply', (planId: unknown) => configWrite(async () => {
     const { record, doctor } = await rea.apply(planId);
     const state = await store.update(s => { s.reaSetups[record.client] = record; });
     return { ok: true, record, doctor, state, message: 'REA setup applied. Restart the host app, then confirm the REA tools in a new session.' };
-  });
+  }));
   handle('rea:doctor', async (client: unknown, consent: unknown) => ({ ok: true, doctor: await rea.doctor(client, consent) }));
 }

@@ -1,3 +1,4 @@
+import type { McpHost, McpReview } from './mcp';
 import type { Offer } from './releases';
 import type { ScanResult } from './hardware';
 import type { ReaClient, ReaDoctor, ReaPlan, ReaPrereqs, ReaSetupRecord, SkillInstall, SkillPlan, SkillRequest } from './skill-types';
@@ -12,7 +13,11 @@ export interface PrereqResult extends Result { prereqs?: ReaPrereqs }
 export interface ReaPlanResult extends Result { plan?: ReaPlan }
 export interface ReaApplyResult extends Result { record?: ReaSetupRecord; doctor?: ReaDoctor }
 export interface ReaDoctorResult extends Result { doctor?: ReaDoctor }
+export interface McpReviewResult extends Result { review?: McpReview }
 export interface HubAPI {
+  mcpReview(id: string, host: McpHost): Promise<McpReviewResult>;
+  mcpApply(token: string, consent: boolean): Promise<Result>;
+  mcpUndo(token: string, consent: boolean): Promise<Result>;
   getState(): Promise<LocalState>;
   scanHardware(consent: boolean): Promise<ScanResult>;
   saveSettings(settings: Settings): Promise<Result>;
