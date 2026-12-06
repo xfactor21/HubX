@@ -179,6 +179,17 @@ async def verify_fixtures(browser):
     assert await page.evaluate('window.__phase2Test.downloads') == 0
     results['unreviewed-release'] = {'manualVerificationWarning': True, 'cancelledNoDownload': True}
     await context.close()
+    context = await mock_context(browser, fixture())
+    page = await context.new_page()
+    await page.clock.set_fixed_time(datetime.fromisoformat('2026-12-06T12:00:00+00:00'))
+    await page.goto('http://localhost:4200')
+    await ready(page)
+    await consent_scan(page)
+    await page.get_by_text('Compatibility rules are out of their 30-day review window.', exact=False).wait_for()
+    assert await page.get_by_role('button', name='Review candidate package', exact=True).count() == 0
+    assert await page.evaluate('window.__phase2Test.checks') == 0
+    results['expired-policy'] = {'manualFallback': True, 'noAutomaticCheck': True}
+    await context.close()
     return results
 
 

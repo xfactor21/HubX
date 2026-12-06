@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
-import type { Offer } from '../../../hubx-core/releases';
+import { VERSION, type Offer } from '../../../hubx-core/releases';
 import type { Progress } from '../../../hubx-core/contracts';
 
 export async function streamDownload(offer: Offer, root: string, signal: AbortSignal, progress: (p: Progress)=>void, fetcher: typeof fetch = fetch) {
@@ -17,7 +17,7 @@ export async function streamDownload(offer: Offer, root: string, signal: AbortSi
   let received=0, last=0;
   const hash=crypto.createHash('sha256');
   try {
-    const response=await fetcher(offer.url,{signal:AbortSignal.any([signal,AbortSignal.timeout(2*60*60*1000)]),redirect:'follow',headers:{'User-Agent':'HubX/3.1.1'}});
+    const response=await fetcher(offer.url,{signal:AbortSignal.any([signal,AbortSignal.timeout(2*60*60*1000)]),redirect:'follow',headers:{'User-Agent':`HubX/${VERSION}`}});
     const final=new URL(response.url);
     if (final.protocol!=='https:' || !['github.com','release-assets.githubusercontent.com','objects.githubusercontent.com'].includes(final.hostname)) throw new Error('Download redirected outside approved GitHub asset hosts.');
     if (!response.ok || !response.body) throw new Error(`Download failed (${response.status}).`);

@@ -104,7 +104,7 @@ const originalTools: CatalogEntry[] = [
   },
   {
     id: "ace-step", name: "ACE-Step", category: "Audio & music", marker: "25", accent: "cyan", license: "Apache-2.0", delivery: "Model and source project", runtime: "Python environment, compatible acceleration, and model weights are required.",
-    description: "Open music-generation foundation model and associated project code.", sourceUrl: "https://github.com/ace-step/ACE-Step", setupUrl: "https://ace-step.github.io/", downloads: []
+    description: "Open music-generation foundation model and associated project code.", sourceUrl: "https://github.com/ace-step/ACE-Step", setupUrl: "https://github.com/ACE-Music/ACE-Step#readme", downloads: []
   },
   {
     id: "whisper", name: "Whisper", category: "Audio & music", marker: "26", accent: "pink", license: "MIT", delivery: "Python package", runtime: "Python, FFmpeg, and a selected speech-recognition model are required.",

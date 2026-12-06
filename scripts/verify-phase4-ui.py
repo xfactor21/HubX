@@ -49,7 +49,7 @@ async def browser_check(pw):
         await page.get_by_role('tab', name='Skills').click()
         await expect(page.locator('.skill-card')).to_have_count(30)
         await open_mcp(page)
-        await expect(page.get_by_text('Phase 4 preview', exact=True)).to_be_visible()
+        await expect(page.locator('.hero-stats').get_by_text('Build 1', exact=True)).to_be_visible()
         await page.locator('.mcp-head').evaluate("el => el.scrollIntoView({block: 'start', behavior: 'instant'})")
         await page.screenshot(path=str(OUT / 'phase4-browser-mcp.png'))
         counts = {}

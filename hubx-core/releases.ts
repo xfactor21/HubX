@@ -1,6 +1,7 @@
 import { craftApps } from './additions';
 
-export const VERSION = '3.1.1';
+export { VERSION } from './build-info';
+import { VERSION } from './build-info';
 export interface PackageSource { id: string; toolId: string; label: string; repo: string; assetPattern: string; kind: string; hardware?: string; note: string }
 export interface ReleaseAsset { name: string; size: number; browser_download_url: string; digest?: string | null }
 export interface Release { tag_name: string; draft?: boolean; prerelease?: boolean; assets: ReleaseAsset[] }
