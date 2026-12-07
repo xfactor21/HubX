@@ -1,0 +1,34 @@
+{
+  "pe": [
+    {
+      "file": "HubX-3.2.0-rc.1-Windows-x64-Setup.exe",
+      "bytes": 111306509,
+      "machine": "0x14c",
+      "certificateDirectorySize": 0,
+      "fileVersion": "3.2.0.1",
+      "productVersion": "3.2.0.1"
+    },
+    {
+      "file": "HubX-3.2.0-rc.1-Windows-x64-portable.exe",
+      "bytes": 110914568,
+      "machine": "0x14c",
+      "certificateDirectorySize": 0,
+      "fileVersion": "3.2.0.1",
+      "productVersion": "3.2.0.1"
+    },
+    {
+      "file": "HubX.exe",
+      "bytes": 246302208,
+      "machine": "0x8664",
+      "certificateDirectorySize": 0,
+      "fileVersion": "3.2.0.1",
+      "productVersion": "3.2.0.1"
+    }
+  ],
+  "nsisArchivesTested": 2,
+  "x64PayloadArchivesTested": 2,
+  "bothEmbeddedExecutablesAndAsarsMatchUnpacked": true,
+  "sourceZipCommit": "9efa21875bf70055942b3fce51efb1ee0fe9bd47",
+  "sourceZipCrcPassed": true,
+  "windowsAndPackagedLinuxAsarSha256": "2346ee21c268c1731d989e257d79f2b755c0506a28d08795db773ccc4c68fdde"
+}

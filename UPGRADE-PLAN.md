@@ -2,12 +2,12 @@
 
 Approved 18 October 2026. Preserve planet.X branding and navy/cyan/pink styling. Work in `upgrade/catalog-skills-mcp`, with a draft pull request. Deliver a tested preview at the end of each phase and wait for approval before beginning the next.
 
-## Checkpoint status — 5 December 2026
+## Checkpoint status — 6 December 2026
 
-- Phases 1–3 approved. [Phase 4](verification/phase4.report/content.md) is ready for review: **131 tests / 1,339 assertions**, lint, typecheck, build, browser and Linux Electron checks passed.
+- Phases 1–4 are in the draft branch. Phase 5 prepares **3.2.0-rc.1 (Build 1)** for review; see the [current verification report](verification/phase5.report/content.md).
 - Five fixed hosted endpoints support reviewed local configuration writes and safe undo in Linux Electron. Other paths are guide-only. Live discovery, OAuth and real Windows/macOS writes are unverified.
-- The draft PR still points to Phase 2 because GitHub returned HTTP 401. The incremental Git bundle includes Phases 3 and 4.
-- Pause before Phase 5. No EXEs built, release published, or changes merged at this checkpoint.
+- [PR #1](https://github.com/xfactor21/HubX/pull/1) remains a draft. `main`, tag `v3.1.1`, and the public release stay unchanged.
+- Before publication: run a genuine Windows x64 lifecycle pilot, review the unsigned-package policy, and obtain final approval. Verify uploaded digests only if publication is later authorized.
 
 ## Phase 1 — catalog, freshness, and instructions
 

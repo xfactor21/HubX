@@ -6,7 +6,7 @@ HubX is a Windows desktop hub for discovering, organizing, and launching open-so
 
 [Download the latest release](https://github.com/xfactor21/HubX/releases/latest) · [Report an issue](https://github.com/xfactor21/HubX/issues)
 
-## Upgrade branch — Phase 4 preview
+## Upgrade branch — Phase 5 release candidate
 
 The `upgrade/catalog-skills-mcp` branch expands the catalog to **53 tools**, including all **13 Crafting Apps plus ArtCraft Launcher**, Voicebox, and newer video, music, and speech tools. Every entry has dated release/source provenance and setup instructions. The branch offers **20 general packages and nine manual hardware choices**; these are not automatic installs or updates to your installed software.
 
@@ -18,7 +18,9 @@ Phase 3 adds a separate **30-entry Skills catalog** and featured REA setup. Clau
 
 Phase 4 adds a separate **30-entry MCP catalog** with server permissions, account requirements, and host guides. The Linux desktop preview can review, write and undo connections for five fixed hosted endpoints in Codex or Claude Code. The browser, Windows, and macOS are guide-only for MCP. Writing a config does not connect to the server. See [Phase 4 verification](verification/phase4.report/content.md).
 
-This is a development preview, **not a new Windows release**. The published **3.1.1** downloads remain unchanged.
+Phase 5 prepares **3.2.0-rc.1 (Build 1)** and checks that an existing 3.1.1 profile survives an upgrade without losing registrations or preferences. ComfyUI’s dated compatibility review has expired, so HubX leaves those choices manual. See [Phase 5 verification](verification/phase5.report/content.md).
+
+The draft branch is **not a new public Windows release**. The published **3.1.1** downloads remain unchanged.
 
 ## What’s inside the published 3.1.1 release
 

@@ -1,0 +1,3 @@
+d4332072622572344a412ed25b2fee243c8708580b3e3f88a49d22bc4cdbfa4e  HubX-3.2.0-rc.1-Windows-x64-Setup.exe
+6148a1f52e2c8732e82a8ca0d93a194410b9dd52843aa90265e3425ba297aa49  HubX-3.2.0-rc.1-Windows-x64-portable.exe
+00eed338c729673a9d32c05558c5da7230ca2160bfdcef7462332d9aadd9d28d  HubX-3.2.0-rc.1-source.zip

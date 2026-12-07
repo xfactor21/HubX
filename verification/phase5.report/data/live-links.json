@@ -1,0 +1,1877 @@
+{
+  "checkedAt": "2026-12-06T23:55:08.608Z",
+  "summary": {
+    "uniqueLinks": 269,
+    "resolvedLinks": 268,
+    "selectors": 29,
+    "selected": 29,
+    "groups": {
+      "tools": {
+        "total": 129,
+        "resolved": 129
+      },
+      "provenance": {
+        "total": 53,
+        "resolved": 53
+      },
+      "skills": {
+        "total": 55,
+        "resolved": 54
+      },
+      "mcpDocs": {
+        "total": 34,
+        "resolved": 34
+      }
+    }
+  },
+  "links": [
+    {
+      "url": "https://aider.chat/docs/install.html",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://aider.chat/docs/install.html"
+    },
+    {
+      "url": "https://anythingllm.com/download",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://anythingllm.com/download"
+    },
+    {
+      "url": "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server"
+    },
+    {
+      "url": "https://claude.com/docs/skills/how-to",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://claude.com/docs/skills/how-to"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/skills",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://code.claude.com/docs/en/skills"
+    },
+    {
+      "url": "https://developers.asana.com/docs/connecting-mcp-clients-to-asanas-v2-server",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://developers.asana.com/docs/connecting-mcp-clients-to-asanas-v2-server"
+    },
+    {
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+    },
+    {
+      "url": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
+    },
+    {
+      "url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/"
+    },
+    {
+      "url": "https://developers.google.com/knowledge/mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://developers.google.com/knowledge/mcp"
+    },
+    {
+      "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+    },
+    {
+      "url": "https://developers.openai.com/codex/mcp/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://learn.chatgpt.com/docs/extend/mcp"
+    },
+    {
+      "url": "https://docs.all-hands.dev/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.openhands.dev/overview/introduction"
+    },
+    {
+      "url": "https://docs.browser-use.com/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.browser-use.com/cloud/quickstart"
+    },
+    {
+      "url": "https://docs.cline.bot/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.cline.bot/cline-overview"
+    },
+    {
+      "url": "https://docs.comfy.org/installation/desktop/windows",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.comfy.org/installation/desktop/overview#install-comfy-desktop-for-your-os"
+    },
+    {
+      "url": "https://docs.continue.dev/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.continue.dev/"
+    },
+    {
+      "url": "https://docs.crewai.com/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.crewai.com/"
+    },
+    {
+      "url": "https://docs.docker.com/docker-hub/mcp-server/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.docker.com/docker-hub/mcp-server/"
+    },
+    {
+      "url": "https://docs.flowiseai.com/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.flowiseai.com/"
+    },
+    {
+      "url": "https://docs.gptr.dev/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.gptr.dev/"
+    },
+    {
+      "url": "https://docs.khoj.dev/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.khoj.dev/"
+    },
+    {
+      "url": "https://docs.langflow.org/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.langflow.org/"
+    },
+    {
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+    },
+    {
+      "url": "https://docs.sentry.io/product/sentry-mcp/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://mcp.sentry.dev/"
+    },
+    {
+      "url": "https://docs.sim.ai/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.sim.ai/introduction"
+    },
+    {
+      "url": "https://docs.stripe.com/mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://docs.stripe.com/mcp"
+    },
+    {
+      "url": "https://getartcraft.com/apps",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps"
+    },
+    {
+      "url": "https://getartcraft.com/apps/cadcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/cadcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/deckcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/deckcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/designcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/designcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/effectcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/effectcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/figcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/figcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/filmcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/filmcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/gridcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/gridcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/lightcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/lightcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/pdfcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/pdfcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/photocraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/photocraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/soundcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/soundcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/vectorcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/vectorcraft"
+    },
+    {
+      "url": "https://getartcraft.com/apps/wordcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://getartcraft.com/apps/wordcraft"
+    },
+    {
+      "url": "https://github.com/ACE-Music/ACE-Step#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ACE-Music/ACE-Step#readme"
+    },
+    {
+      "url": "https://github.com/Acly/krita-ai-diffusion",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Acly/krita-ai-diffusion"
+    },
+    {
+      "url": "https://github.com/Acly/krita-ai-diffusion#installation",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Acly/krita-ai-diffusion#installation"
+    },
+    {
+      "url": "https://github.com/Acly/krita-ai-diffusion/commit/828b70c33c5c97f326e03170cd693beef798231e",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Acly/krita-ai-diffusion/commit/828b70c33c5c97f326e03170cd693beef798231e"
+    },
+    {
+      "url": "https://github.com/Acly/krita-ai-diffusion/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Acly/krita-ai-diffusion/releases"
+    },
+    {
+      "url": "https://github.com/Aider-AI/aider",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Aider-AI/aider"
+    },
+    {
+      "url": "https://github.com/Aider-AI/aider/commit/5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Aider-AI/aider/commit/5dc9490bb35f9729ef2c95d00a19ccd30c26339c"
+    },
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI/commit/d07dff4565ea9804277fff8cdfa0c817e08c3d44",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Comfy-Org/ComfyUI/commit/d07dff4565ea9804277fff8cdfa0c817e08c3d44"
+    },
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Comfy-Org/ComfyUI/releases"
+    },
+    {
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/FlowiseAI/Flowise"
+    },
+    {
+      "url": "https://github.com/FlowiseAI/Flowise/commit/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/FlowiseAI/Flowise/commit/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb"
+    },
+    {
+      "url": "https://github.com/Future-House/paper-qa",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Future-House/paper-qa"
+    },
+    {
+      "url": "https://github.com/Future-House/paper-qa#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Future-House/paper-qa#readme"
+    },
+    {
+      "url": "https://github.com/Future-House/paper-qa/commit/57e89f7223b0960d5ee5ea048c69e3c47e088572",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Future-House/paper-qa/commit/57e89f7223b0960d5ee5ea048c69e3c47e088572"
+    },
+    {
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ItzCrazyKns/Vane"
+    },
+    {
+      "url": "https://github.com/ItzCrazyKns/Vane#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ItzCrazyKns/Vane#readme"
+    },
+    {
+      "url": "https://github.com/ItzCrazyKns/Vane/commit/348feca3e378fb4157b217724ed508dc707f853f",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ItzCrazyKns/Vane/commit/348feca3e378fb4157b217724ed508dc707f853f"
+    },
+    {
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/LearningCircuit/local-deep-research"
+    },
+    {
+      "url": "https://github.com/LearningCircuit/local-deep-research#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/LearningCircuit/local-deep-research#readme"
+    },
+    {
+      "url": "https://github.com/LearningCircuit/local-deep-research/commit/80b2d18459fcfcd5694dac9319a510a340e0f3ab",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/LearningCircuit/local-deep-research/commit/80b2d18459fcfcd5694dac9319a510a340e0f3ab"
+    },
+    {
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/LibreChat-AI/LibreChat"
+    },
+    {
+      "url": "https://github.com/LibreChat-AI/LibreChat/commit/e081b566a42d3a83b8102157bd7806cf4ff63b17",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/LibreChat-AI/LibreChat/commit/e081b566a42d3a83b8102157bd7806cf4ff63b17"
+    },
+    {
+      "url": "https://github.com/Lightricks/LTX-2",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Lightricks/LTX-2"
+    },
+    {
+      "url": "https://github.com/Lightricks/LTX-2#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Lightricks/LTX-2#readme"
+    },
+    {
+      "url": "https://github.com/Lightricks/LTX-2/commit/be6d6d0a69d11a0a399c462ed92606692e5f8697",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Lightricks/LTX-2/commit/be6d6d0a69d11a0a399c462ed92606692e5f8697"
+    },
+    {
+      "url": "https://github.com/Lightricks/LTX-Video",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Lightricks/LTX-Video"
+    },
+    {
+      "url": "https://github.com/Lightricks/LTX-Video#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Lightricks/LTX-Video#readme"
+    },
+    {
+      "url": "https://github.com/Lightricks/LTX-Video/commit/4b2d053057623ddd4d0a1d3e9cd28890e9ef487f",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Lightricks/LTX-Video/commit/4b2d053057623ddd4d0a1d3e9cd28890e9ef487f"
+    },
+    {
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Mintplex-Labs/anything-llm"
+    },
+    {
+      "url": "https://github.com/Mintplex-Labs/anything-llm/commit/d7d68e75c422d10384b8aa30f72d6d032fcc555e",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Mintplex-Labs/anything-llm/commit/d7d68e75c422d10384b8aa30f72d6d032fcc555e"
+    },
+    {
+      "url": "https://github.com/Mintplex-Labs/anything-llm/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Mintplex-Labs/anything-llm/releases"
+    },
+    {
+      "url": "https://github.com/OpenHands/OpenHands",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/OpenHands/OpenHands"
+    },
+    {
+      "url": "https://github.com/OpenHands/OpenHands/commit/852132d38dbc15e03d6825bbacbeb971c72575be",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/OpenHands/OpenHands/commit/852132d38dbc15e03d6825bbacbeb971c72575be"
+    },
+    {
+      "url": "https://github.com/OpenHands/OpenHands/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/OpenHands/OpenHands/releases"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/QwenLM/Qwen3-TTS"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/QwenLM/Qwen3-TTS#readme"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS/commit/022e286b98fbec7e1e916cb940cdf532cd9f488e",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/QwenLM/Qwen3-TTS/commit/022e286b98fbec7e1e916cb940cdf532cd9f488e"
+    },
+    {
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/SYSTRAN/faster-whisper"
+    },
+    {
+      "url": "https://github.com/SYSTRAN/faster-whisper#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/SYSTRAN/faster-whisper#readme"
+    },
+    {
+      "url": "https://github.com/SYSTRAN/faster-whisper/commit/9e472ae9de8bb374552f531f752654554b76b2d6",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/SYSTRAN/faster-whisper/commit/9e472ae9de8bb374552f531f752654554b76b2d6"
+    },
+    {
+      "url": "https://github.com/TabbyML/tabby",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/TabbyML/tabby"
+    },
+    {
+      "url": "https://github.com/TabbyML/tabby/commit/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/TabbyML/tabby/commit/21b29048d7bcf6b94f9f482f2d0fd05efadfd19f"
+    },
+    {
+      "url": "https://github.com/TabbyML/tabby/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/TabbyML/tabby/releases"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Wan-Video/Wan2.1"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.1#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Wan-Video/Wan2.1#readme"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.1/commit/9737cba9c1c3c4d04b33fcad41c111989865d315",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Wan-Video/Wan2.1/commit/9737cba9c1c3c4d04b33fcad41c111989865d315"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Wan-Video/Wan2.2"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.2#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Wan-Video/Wan2.2#readme"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.2/commit/1ea34ff48f87168174e12956e200b1d908b1c5ff",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/Wan-Video/Wan2.2/commit/1ea34ff48f87168174e12956e200b1d908b1c5ff"
+    },
+    {
+      "url": "https://github.com/ace-step/ACE-Step",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ACE-Music/ACE-Step"
+    },
+    {
+      "url": "https://github.com/ace-step/ACE-Step-1.5",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ACE-Music/ACE-Step-1.5"
+    },
+    {
+      "url": "https://github.com/ace-step/ACE-Step-1.5#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ACE-Music/ACE-Step-1.5"
+    },
+    {
+      "url": "https://github.com/ace-step/ACE-Step-1.5/commit/ca1e85fe9430179831e6bc6be790c332190a3866",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ACE-Music/ACE-Step-1.5/commit/ca1e85fe9430179831e6bc6be790c332190a3866"
+    },
+    {
+      "url": "https://github.com/ace-step/ACE-Step/commit/1bee4c9f5b43e30995f8d4d33b3919197ce1bd68",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/ACE-Music/ACE-Step/commit/1bee4c9f5b43e30995f8d4d33b3919197ce1bd68"
+    },
+    {
+      "url": "https://github.com/activepieces/activepieces",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/activepieces/activepieces"
+    },
+    {
+      "url": "https://github.com/activepieces/activepieces/commit/860ce5b87c43856549586ee7b44007ba0937efdf",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/activepieces/activepieces/commit/860ce5b87c43856549586ee7b44007ba0937efdf"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/algorithmic-art/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/algorithmic-art/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/brand-guidelines/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/brand-guidelines/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/claude-api/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/claude-api/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/internal-comms/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/internal-comms/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/mcp-builder/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/mcp-builder/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/pdf/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/pdf/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/skill-creator/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/skill-creator/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/slack-gif-creator/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/slack-gif-creator/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/theme-factory/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/theme-factory/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/web-artifacts-builder/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/web-artifacts-builder/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/webapp-testing/LICENSE.txt",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/webapp-testing/LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/algorithmic-art",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/algorithmic-art"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/brand-guidelines",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/brand-guidelines"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/claude-api",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/claude-api"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/internal-comms",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/internal-comms"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/mcp-builder",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/mcp-builder"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/pdf",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/pdf"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/skill-creator",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/skill-creator"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/slack-gif-creator",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/slack-gif-creator"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/theme-factory",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/theme-factory"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/web-artifacts-builder",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/web-artifacts-builder"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/webapp-testing",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/webapp-testing"
+    },
+    {
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/assafelovic/gpt-researcher"
+    },
+    {
+      "url": "https://github.com/assafelovic/gpt-researcher/commit/3582a6841fe7dc801e2a34e34ee408641aea9bce",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/assafelovic/gpt-researcher/commit/3582a6841fe7dc801e2a34e34ee408641aea9bce"
+    },
+    {
+      "url": "https://github.com/browser-use/browser-use",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/browser-use/browser-use"
+    },
+    {
+      "url": "https://github.com/browser-use/browser-use/commit/aa093a843da5edbf323c0b4145c9b6a0db3ecde8",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/browser-use/browser-use/commit/aa093a843da5edbf323c0b4145c9b6a0db3ecde8"
+    },
+    {
+      "url": "https://github.com/cline/cline",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/cline/cline"
+    },
+    {
+      "url": "https://github.com/cline/cline/commit/a42df8c8d5fd9d9f9a9073589baffe32ea9bb2f0",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/cline/cline/commit/a42df8c8d5fd9d9f9a9073589baffe32ea9bb2f0"
+    },
+    {
+      "url": "https://github.com/cline/cline/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/cline/cline/releases"
+    },
+    {
+      "url": "https://github.com/continuedev/continue",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/continuedev/continue"
+    },
+    {
+      "url": "https://github.com/continuedev/continue/commit/5522c6f44ca0ac3528b37244818fbfa39b5af470",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/continuedev/continue/commit/5522c6f44ca0ac3528b37244818fbfa39b5af470"
+    },
+    {
+      "url": "https://github.com/crewAIInc/crewAI",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/crewAIInc/crewAI"
+    },
+    {
+      "url": "https://github.com/crewAIInc/crewAI/commit/40bb2d3b586e8367d206090cc62df5242206008f",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/crewAIInc/crewAI/commit/40bb2d3b586e8367d206090cc62df5242206008f"
+    },
+    {
+      "url": "https://github.com/github/github-mcp-server",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/github/github-mcp-server"
+    },
+    {
+      "url": "https://github.com/hexgrad/kokoro",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/hexgrad/kokoro"
+    },
+    {
+      "url": "https://github.com/hexgrad/kokoro#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/hexgrad/kokoro#readme"
+    },
+    {
+      "url": "https://github.com/hexgrad/kokoro/commit/dfb907a02bba8152ca444717ca5d78747ccb4bec",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/hexgrad/kokoro/commit/dfb907a02bba8152ca444717ca5d78747ccb4bec"
+    },
+    {
+      "url": "https://github.com/hpcaitech/Open-Sora",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/hpcaitech/Open-Sora"
+    },
+    {
+      "url": "https://github.com/hpcaitech/Open-Sora/commit/7ad6a96a135feb81f755c84fb391818718f6beb2",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/hpcaitech/Open-Sora/commit/7ad6a96a135feb81f755c84fb391818718f6beb2"
+    },
+    {
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/invoke-ai/InvokeAI"
+    },
+    {
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/de172fa7685ced4394c0e6ac4716f0a63fe8751e",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/invoke-ai/InvokeAI/commit/de172fa7685ced4394c0e6ac4716f0a63fe8751e"
+    },
+    {
+      "url": "https://github.com/jamiepine/voicebox/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/jamiepine/voicebox/releases"
+    },
+    {
+      "url": "https://github.com/janhq/jan",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/janhq/jan"
+    },
+    {
+      "url": "https://github.com/janhq/jan/commit/a86d87ebcfb7eb542dbc548cd3a5936b4650c3c6",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/janhq/jan/commit/a86d87ebcfb7eb542dbc548cd3a5936b4650c3c6"
+    },
+    {
+      "url": "https://github.com/janhq/jan/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/janhq/jan/releases"
+    },
+    {
+      "url": "https://github.com/khoj-ai/khoj",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/khoj-ai/khoj"
+    },
+    {
+      "url": "https://github.com/khoj-ai/khoj/commit/ae229ca894c0b80ad84664afcfdde523b5e87057",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/khoj-ai/khoj/commit/ae229ca894c0b80ad84664afcfdde523b5e87057"
+    },
+    {
+      "url": "https://github.com/langflow-ai/langflow",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/langflow-ai/langflow"
+    },
+    {
+      "url": "https://github.com/langflow-ai/langflow/commit/972d56c47d3830d17060ee85cfaad152df823041",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/langflow-ai/langflow/commit/972d56c47d3830d17060ee85cfaad152df823041"
+    },
+    {
+      "url": "https://github.com/lllyasviel/stable-diffusion-webui-forge",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/lllyasviel/stable-diffusion-webui-forge"
+    },
+    {
+      "url": "https://github.com/lllyasviel/stable-diffusion-webui-forge#installation",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/lllyasviel/stable-diffusion-webui-forge#installation"
+    },
+    {
+      "url": "https://github.com/lllyasviel/stable-diffusion-webui-forge/commit/dfdcbab685e57677014f05a3309b48cc87383167",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/lllyasviel/stable-diffusion-webui-forge/commit/dfdcbab685e57677014f05a3309b48cc87383167"
+    },
+    {
+      "url": "https://github.com/lllyasviel/stable-diffusion-webui-forge/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/lllyasviel/stable-diffusion-webui-forge/releases"
+    },
+    {
+      "url": "https://github.com/microsoft/autogen",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/microsoft/autogen"
+    },
+    {
+      "url": "https://github.com/microsoft/autogen/commit/004749e6b7102c8fd317b9b1499ce5807223c278",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/microsoft/autogen/commit/004749e6b7102c8fd317b9b1499ce5807223c278"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+    },
+    {
+      "url": "https://github.com/morluto/rea",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/morluto/rea"
+    },
+    {
+      "url": "https://github.com/morluto/rea/blob/1d896e03b776453282beca7fd89338be778bfca2/LICENSE",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/morluto/rea/blob/1d896e03b776453282beca7fd89338be778bfca2/LICENSE"
+    },
+    {
+      "url": "https://github.com/morluto/rea/blob/1d896e03b776453282beca7fd89338be778bfca2/docs/client-configuration.md",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/morluto/rea/blob/1d896e03b776453282beca7fd89338be778bfca2/docs/client-configuration.md"
+    },
+    {
+      "url": "https://github.com/morluto/rea/blob/1d896e03b776453282beca7fd89338be778bfca2/docs/installation.md",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/morluto/rea/blob/1d896e03b776453282beca7fd89338be778bfca2/docs/installation.md"
+    },
+    {
+      "url": "https://github.com/myshell-ai/OpenVoice",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/myshell-ai/OpenVoice"
+    },
+    {
+      "url": "https://github.com/myshell-ai/OpenVoice/commit/74a1d147b17a8c3092dd5430504bd83ef6c7eb23",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/myshell-ai/OpenVoice/commit/74a1d147b17a8c3092dd5430504bd83ef6c7eb23"
+    },
+    {
+      "url": "https://github.com/openai/plugins",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins"
+    },
+    {
+      "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/.codex-plugin/plugin.json",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/.codex-plugin/plugin.json"
+    },
+    {
+      "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/.codex-plugin/plugin.json",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/.codex-plugin/plugin.json"
+    },
+    {
+      "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/LICENSE",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/LICENSE"
+    },
+    {
+      "url": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/LICENSE",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/LICENSE"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/skills/react-best-practices",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/skills/react-best-practices"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/skills/shadcn-best-practices",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/skills/shadcn-best-practices"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/skills/supabase-best-practices",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-apps/skills/supabase-best-practices"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/accessibility-and-inclusive-visualization",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/accessibility-and-inclusive-visualization"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/data-visualization",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/data-visualization"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/testing-data-visualizations",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/build-web-data-visualization/skills/testing-data-visualizations"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/building-native-ui",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/building-native-ui"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/native-data-fetching",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/native-data-fetching"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/upgrading-expo",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/upgrading-expo"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/brainstorming",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/brainstorming"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/receiving-code-review",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/receiving-code-review"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/requesting-code-review",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/requesting-code-review"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/systematic-debugging",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/systematic-debugging"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/test-driven-development",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/test-driven-development"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/verification-before-completion",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/verification-before-completion"
+    },
+    {
+      "url": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/writing-plans",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/plugins/tree/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/writing-plans"
+    },
+    {
+      "url": "https://github.com/openai/whisper",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/whisper"
+    },
+    {
+      "url": "https://github.com/openai/whisper#setup",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/whisper#setup"
+    },
+    {
+      "url": "https://github.com/openai/whisper/commit/86098128c0b4f24f0e2aa2994de830614b474227",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/openai/whisper/commit/86098128c0b4f24f0e2aa2994de830614b474227"
+    },
+    {
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/resemble-ai/chatterbox"
+    },
+    {
+      "url": "https://github.com/resemble-ai/chatterbox#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/resemble-ai/chatterbox#readme"
+    },
+    {
+      "url": "https://github.com/resemble-ai/chatterbox/commit/5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/resemble-ai/chatterbox/commit/5de7a54aa4e5e2baadb0182dde554908b48b85c2"
+    },
+    {
+      "url": "https://github.com/simstudioai/sim",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/simstudioai/sim"
+    },
+    {
+      "url": "https://github.com/simstudioai/sim/commit/c6cef5f87b6a1d1d01df89e7140bad9e9fd4c2e2",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/simstudioai/sim/commit/c6cef5f87b6a1d1d01df89e7140bad9e9fd4c2e2"
+    },
+    {
+      "url": "https://github.com/storytold/cadcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/cadcraft"
+    },
+    {
+      "url": "https://github.com/storytold/cadcraft/commit/b23d362f6af1dd77e319728f1d85882b098626fe",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/cadcraft/commit/b23d362f6af1dd77e319728f1d85882b098626fe"
+    },
+    {
+      "url": "https://github.com/storytold/cadcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/cadcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/craft-launcher",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/craft-launcher"
+    },
+    {
+      "url": "https://github.com/storytold/craft-launcher/commit/ad7f24a912d6f6cd586f5306d85ab22ef9bf2cbe",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/craft-launcher/commit/ad7f24a912d6f6cd586f5306d85ab22ef9bf2cbe"
+    },
+    {
+      "url": "https://github.com/storytold/craft-launcher/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/craft-launcher/releases"
+    },
+    {
+      "url": "https://github.com/storytold/deckcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/deckcraft"
+    },
+    {
+      "url": "https://github.com/storytold/deckcraft/commit/22db9261f9d1a214c296fd390173130c45d76d66",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/deckcraft/commit/22db9261f9d1a214c296fd390173130c45d76d66"
+    },
+    {
+      "url": "https://github.com/storytold/deckcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/deckcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/designcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/designcraft"
+    },
+    {
+      "url": "https://github.com/storytold/designcraft/commit/7cb8b12507def48fb9346e5004340b5e8e4cfcb7",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/designcraft/commit/7cb8b12507def48fb9346e5004340b5e8e4cfcb7"
+    },
+    {
+      "url": "https://github.com/storytold/designcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/designcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/effectcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/effectcraft"
+    },
+    {
+      "url": "https://github.com/storytold/effectcraft/commit/f36b2b3e6bd121dc52b00503cdf8d60f42ac242a",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/effectcraft/commit/f36b2b3e6bd121dc52b00503cdf8d60f42ac242a"
+    },
+    {
+      "url": "https://github.com/storytold/effectcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/effectcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/figcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/figcraft"
+    },
+    {
+      "url": "https://github.com/storytold/figcraft/commit/3a9610d48005db36d93bbe628dab429799afe586",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/figcraft/commit/3a9610d48005db36d93bbe628dab429799afe586"
+    },
+    {
+      "url": "https://github.com/storytold/figcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/figcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/filmcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/filmcraft"
+    },
+    {
+      "url": "https://github.com/storytold/filmcraft/commit/4a69a038d32761f604b3c7e4845b21fb40b3cbe4",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/filmcraft/commit/4a69a038d32761f604b3c7e4845b21fb40b3cbe4"
+    },
+    {
+      "url": "https://github.com/storytold/filmcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/filmcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/gridcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/gridcraft"
+    },
+    {
+      "url": "https://github.com/storytold/gridcraft/commit/c30fa3f1cf324603f3bfc0171689b1d4083b40e5",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/gridcraft/commit/c30fa3f1cf324603f3bfc0171689b1d4083b40e5"
+    },
+    {
+      "url": "https://github.com/storytold/gridcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/gridcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/lightcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/lightcraft"
+    },
+    {
+      "url": "https://github.com/storytold/lightcraft/commit/4f0b110bcbd2e350c6d97b47f1d824c2222295c4",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/lightcraft/commit/4f0b110bcbd2e350c6d97b47f1d824c2222295c4"
+    },
+    {
+      "url": "https://github.com/storytold/lightcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/lightcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/pdfcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/pdfcraft"
+    },
+    {
+      "url": "https://github.com/storytold/pdfcraft/commit/d8b27058252da24a08df8ff06c23418ac4fb97a1",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/pdfcraft/commit/d8b27058252da24a08df8ff06c23418ac4fb97a1"
+    },
+    {
+      "url": "https://github.com/storytold/pdfcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/pdfcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/photocraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/photocraft"
+    },
+    {
+      "url": "https://github.com/storytold/photocraft/commit/2d0f3b61cfbba1d0c9779bd9e8220368dd2668e5",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/photocraft/commit/2d0f3b61cfbba1d0c9779bd9e8220368dd2668e5"
+    },
+    {
+      "url": "https://github.com/storytold/photocraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/photocraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/soundcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/soundcraft"
+    },
+    {
+      "url": "https://github.com/storytold/soundcraft/commit/c1bf044a85b55e9aa083624c39fabddbb08dadeb",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/soundcraft/commit/c1bf044a85b55e9aa083624c39fabddbb08dadeb"
+    },
+    {
+      "url": "https://github.com/storytold/soundcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/soundcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/vectorcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/vectorcraft"
+    },
+    {
+      "url": "https://github.com/storytold/vectorcraft/commit/904f0fe5227bd987d55319e89a38b4b8f046998c",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/vectorcraft/commit/904f0fe5227bd987d55319e89a38b4b8f046998c"
+    },
+    {
+      "url": "https://github.com/storytold/vectorcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/vectorcraft/releases"
+    },
+    {
+      "url": "https://github.com/storytold/wordcraft",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/wordcraft"
+    },
+    {
+      "url": "https://github.com/storytold/wordcraft/commit/f2e15cf8f899a79899a2d9595ca4ce7df1e5ea22",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/wordcraft/commit/f2e15cf8f899a79899a2d9595ca4ce7df1e5ea22"
+    },
+    {
+      "url": "https://github.com/storytold/wordcraft/releases",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/storytold/wordcraft/releases"
+    },
+    {
+      "url": "https://github.com/upstash/context7",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/upstash/context7"
+    },
+    {
+      "url": "https://github.com/xfactor21/voicebox",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/xfactor21/voicebox"
+    },
+    {
+      "url": "https://github.com/xfactor21/voicebox/commit/51f49dea198384b4eb6087b72c17057c6eb1c1cd",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/xfactor21/voicebox/commit/51f49dea198384b4eb6087b72c17057c6eb1c1cd"
+    },
+    {
+      "url": "https://github.com/zai-org/CogVideo",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/zai-org/CogVideo"
+    },
+    {
+      "url": "https://github.com/zai-org/CogVideo#readme",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/zai-org/CogVideo#readme"
+    },
+    {
+      "url": "https://github.com/zai-org/CogVideo/commit/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://github.com/zai-org/CogVideo/commit/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2"
+    },
+    {
+      "url": "https://hpcaitech.github.io/Open-Sora/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://hpcaitech.github.io/Open-Sora/"
+    },
+    {
+      "url": "https://huggingface.co/docs/hub/en/agents-mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://huggingface.co/docs/hub/en/agents-mcp"
+    },
+    {
+      "url": "https://invoke-ai.github.io/InvokeAI/installation/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "http://v6.invoke.ai/installation/"
+    },
+    {
+      "url": "https://jan.ai/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://www.jan.ai/"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://learn.chatgpt.com/docs/build-skills"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/support/mcp-developer-reference",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://learn.microsoft.com/en-us/training/support/mcp-developer-reference"
+    },
+    {
+      "url": "https://linear.app/docs/mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://linear.app/docs/mcp"
+    },
+    {
+      "url": "https://microsoft.github.io/autogen/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://microsoft.github.io/autogen/"
+    },
+    {
+      "url": "https://neon.com/docs/ai/neon-mcp-server",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://neon.com/docs/ai/neon-mcp-server"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-server-git/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://pypi.org/project/mcp-server-git/"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-server-time/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://pypi.org/project/mcp-server-time/"
+    },
+    {
+      "url": "https://research.myshell.ai/open-voice",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://research.myshell.ai/open-voice"
+    },
+    {
+      "url": "https://shopify.dev/docs/api/ai-toolkit",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://shopify.dev/docs/api/ai-toolkit"
+    },
+    {
+      "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://supabase.com/docs/guides/ai-tools/mcp"
+    },
+    {
+      "url": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+    },
+    {
+      "url": "https://tabby.tabbyml.com/docs/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://tabby.tabbyml.com/docs/"
+    },
+    {
+      "url": "https://ui.shadcn.com/docs/mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://ui.shadcn.com/docs/mcp"
+    },
+    {
+      "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://vercel.com/docs/agent-resources/vercel-mcp"
+    },
+    {
+      "url": "https://voicebox.sh",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://voicebox.sh/"
+    },
+    {
+      "url": "https://www.activepieces.com/docs/install/overview",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://www.activepieces.com/docs/install/overview"
+    },
+    {
+      "url": "https://www.librechat.ai/docs/",
+      "method": "HEAD",
+      "status": 200,
+      "finalUrl": "https://www.librechat.ai/docs"
+    },
+    {
+      "url": "https://www.npmjs.com/package/rea-agents/v/6.7.0",
+      "method": "GET (range request)",
+      "status": 403,
+      "finalUrl": "https://www.npmjs.com/package/rea-agents/v/6.7.0"
+    }
+  ],
+  "releases": [
+    {
+      "id": "anythingllm",
+      "tag": "v1.20.0",
+      "name": "AnythingLLMDesktop.exe",
+      "bytes": 396626360,
+      "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.20.0/AnythingLLMDesktop.exe",
+      "publisherDigest": "sha256:63dad00f576986d5403a3ff5f354192347ecafdbb885e10168e3d8b77c725f55"
+    },
+    {
+      "id": "jan",
+      "tag": "v0.8.8",
+      "name": "Jan_0.8.8_x64-setup.exe",
+      "bytes": 571697752,
+      "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+      "publisherDigest": "sha256:08aca371733b76200e44e95d677cdd15e96609f86f919de57b97a5358ca21e9b"
+    },
+    {
+      "id": "krita-ai-diffusion",
+      "tag": "v1.53.0",
+      "name": "krita_ai_diffusion-1.53.0.zip",
+      "bytes": 3140257,
+      "url": "https://github.com/Acly/krita-ai-diffusion/releases/download/v1.53.0/krita_ai_diffusion-1.53.0.zip",
+      "publisherDigest": "sha256:05b4e4072faecbcfa441a8829c97492cfe35974c92e407d0197db4e78ec91cbe"
+    },
+    {
+      "id": "cline",
+      "tag": "v4.1.28",
+      "name": "cline-4.1.28.vsix",
+      "bytes": 14277755,
+      "url": "https://github.com/cline/cline/releases/download/v4.1.28/cline-4.1.28.vsix",
+      "publisherDigest": "sha256:83b87f50bbe83b8192f3f19c2a6c69be12526a58adaf6dcbc6bb8a2d0e382582"
+    },
+    {
+      "id": "openhands",
+      "tag": "v1.49.0",
+      "name": "OpenHands-Agent-Canvas-Setup-1.49.0.exe",
+      "bytes": 169170452,
+      "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.49.0/OpenHands-Agent-Canvas-Setup-1.49.0.exe",
+      "publisherDigest": "sha256:783d13a09662acacc8632ffa62b6961a61887b18fcced58d9728c42c97e0bbd6"
+    },
+    {
+      "id": "voicebox",
+      "tag": "v0.7.2",
+      "name": "Voicebox_0.7.2_x64-setup.exe",
+      "bytes": 574258125,
+      "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64-setup.exe",
+      "publisherDigest": "sha256:cf5b18273848596a9d524b86a524096ae5b1b142a94771ba97e085481795dc73"
+    },
+    {
+      "id": "artcraft-launcher",
+      "tag": "v0.20.7",
+      "name": "artcraft-launcher-0.20.7-windows-x64.msi",
+      "bytes": 19386368,
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-windows-x64.msi",
+      "publisherDigest": "sha256:e7c58daf3ee24a3e4a85306d263ab0a53ea9e39c86fcbe80772773c27e3c8ce7"
+    },
+    {
+      "id": "photocraft",
+      "tag": "v0.24.2",
+      "name": "photocraft-0.24.2-windows-x64.msi",
+      "bytes": 164433920,
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-x64.msi",
+      "publisherDigest": "sha256:862d1ec09e3e55e1ee77d0d0a2ec865d86d3405b77a557fbef442fd2b2058d16"
+    },
+    {
+      "id": "vectorcraft",
+      "tag": "v0.25.2",
+      "name": "vectorcraft-0.25.2-windows-x64.msi",
+      "bytes": 185028608,
+      "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
+      "publisherDigest": "sha256:cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320"
+    },
+    {
+      "id": "filmcraft",
+      "tag": "v0.21.0",
+      "name": "filmcraft-0.21.0-windows-x64.msi",
+      "bytes": 100438016,
+      "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi",
+      "publisherDigest": "sha256:9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f"
+    },
+    {
+      "id": "lightcraft",
+      "tag": "v0.22.0",
+      "name": "lightcraft-0.22.0-windows-x64.msi",
+      "bytes": 108363776,
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi",
+      "publisherDigest": "sha256:4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff"
+    },
+    {
+      "id": "pdfcraft",
+      "tag": "v0.23.2",
+      "name": "pdfcraft-0.23.2-windows-x64.msi",
+      "bytes": 129761280,
+      "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+      "publisherDigest": "sha256:3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512"
+    },
+    {
+      "id": "effectcraft",
+      "tag": "v0.26.0",
+      "name": "effectcraft-0.26.0-windows-x64.msi",
+      "bytes": 79441920,
+      "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+      "publisherDigest": "sha256:719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7"
+    },
+    {
+      "id": "designcraft",
+      "tag": "v0.22.0",
+      "name": "designcraft-0.22.0-windows-x64.msi",
+      "bytes": 108568576,
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+      "publisherDigest": "sha256:f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c"
+    },
+    {
+      "id": "figcraft",
+      "tag": "v0.20.0",
+      "name": "figcraft-0.20.0-windows-x64.msi",
+      "bytes": 101314560,
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi",
+      "publisherDigest": "sha256:09ea984a5fb1d385beba553af9852af3b1f6d632bc5dee92c809cc3c768316b7"
+    },
+    {
+      "id": "wordcraft",
+      "tag": "v0.20.1",
+      "name": "wordcraft-0.20.1-windows-x64.msi",
+      "bytes": 130940928,
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-windows-x64.msi",
+      "publisherDigest": "sha256:6bcbf05ee46c1c0f314cc5a28f1f61586bf566d08c0b60cff3c0fef7a4bfe018"
+    },
+    {
+      "id": "soundcraft",
+      "tag": "v0.21.0",
+      "name": "soundcraft-0.21.0-windows-x64.msi",
+      "bytes": 20967424,
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
+      "publisherDigest": "sha256:fa874765eec18bdb23ae71312e465bc4216fe7391daab25445352769f3a0dddb"
+    },
+    {
+      "id": "deckcraft",
+      "tag": "v0.20.0",
+      "name": "deckcraft-0.20.0-windows-x64.msi",
+      "bytes": 87953408,
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+      "publisherDigest": "sha256:4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56"
+    },
+    {
+      "id": "cadcraft",
+      "tag": "v0.21.0",
+      "name": "cadcraft-0.21.0-windows-x64.msi",
+      "bytes": 71856128,
+      "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+      "publisherDigest": "sha256:164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92"
+    },
+    {
+      "id": "gridcraft",
+      "tag": "v0.20.0",
+      "name": "gridcraft-0.20.0-windows-x64.msi",
+      "bytes": 50204672,
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
+      "publisherDigest": "sha256:1c257edf62fad88e4bf0a737e22a635230b9181cb4452725c0aeb69c4e7e388d"
+    },
+    {
+      "id": "comfyui-nvidia",
+      "tag": "v0.47.0",
+      "name": "ComfyUI_windows_portable_nvidia.7z",
+      "bytes": 2107960067,
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.47.0/ComfyUI_windows_portable_nvidia.7z",
+      "publisherDigest": "sha256:8ab3f3f22161689436befe60fcc127a306577ab4eec3b524d0ef6ecd1aed8153"
+    },
+    {
+      "id": "comfyui-nvidia-arm64",
+      "tag": "v0.47.0",
+      "name": "ComfyUI_windows_portable_nvidia_arm64.7z",
+      "bytes": 1948335231,
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.47.0/ComfyUI_windows_portable_nvidia_arm64.7z",
+      "publisherDigest": "sha256:b09afed7b7befb36ce0ed27090018ed3cc53d53ca55bdb2e50bd3b651534ec1e"
+    },
+    {
+      "id": "comfyui-nvidia-cu126",
+      "tag": "v0.47.0",
+      "name": "ComfyUI_windows_portable_nvidia_cu126.7z",
+      "bytes": 1999512675,
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.47.0/ComfyUI_windows_portable_nvidia_cu126.7z",
+      "publisherDigest": "sha256:62c91355ce9e69615ed3d9eac1fa84e59c1935d5a678610dd7f628121c4b82d9"
+    },
+    {
+      "id": "comfyui-amd",
+      "tag": "v0.47.0",
+      "name": "ComfyUI_windows_portable_amd.7z",
+      "bytes": 1725322377,
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.47.0/ComfyUI_windows_portable_amd.7z",
+      "publisherDigest": "sha256:10bba38a4340ce96607840d5efd2284fe27d8702b529819bd518c7406511769c"
+    },
+    {
+      "id": "comfyui-intel",
+      "tag": "v0.47.0",
+      "name": "ComfyUI_windows_portable_intel.7z",
+      "bytes": 1540449828,
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.47.0/ComfyUI_windows_portable_intel.7z",
+      "publisherDigest": "sha256:3bd23478c6a2593a867688f5e5ebeba0463b3d01155d4741ca4cd4b8f5711bc2"
+    },
+    {
+      "id": "forge-nvidia",
+      "tag": "latest",
+      "name": "webui_forge_cu124_torch24.7z",
+      "bytes": 1891112892,
+      "url": "https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu124_torch24.7z",
+      "publisherDigest": null
+    },
+    {
+      "id": "tabby-cpu",
+      "tag": "v0.32.0",
+      "name": "tabby_x86_64-windows-msvc-cpu.zip",
+      "bytes": 35562674,
+      "url": "https://github.com/TabbyML/tabby/releases/download/v0.32.0/tabby_x86_64-windows-msvc-cpu.zip",
+      "publisherDigest": "sha256:d492b1e49433fcdbe5be954ae54adf56a3f3cc20f8a824fa957b992b5ed3ac78"
+    },
+    {
+      "id": "tabby-cuda124",
+      "tag": "v0.32.0",
+      "name": "tabby_x86_64-windows-msvc-cuda124.zip",
+      "bytes": 159848926,
+      "url": "https://github.com/TabbyML/tabby/releases/download/v0.32.0/tabby_x86_64-windows-msvc-cuda124.zip",
+      "publisherDigest": "sha256:7f6632ccea11a8769ff698c27d11e8dc87e9db5b177999dd298112f2b12fc25d"
+    },
+    {
+      "id": "tabby-vulkan",
+      "tag": "v0.32.0",
+      "name": "tabby_x86_64-windows-msvc-vulkan.zip",
+      "bytes": 44318871,
+      "url": "https://github.com/TabbyML/tabby/releases/download/v0.32.0/tabby_x86_64-windows-msvc-vulkan.zip",
+      "publisherDigest": "sha256:2395d582418a45a6c607c4f47acfa42ca7df6dc16d2932a9ce507e2c77f4cccb"
+    }
+  ]
+}

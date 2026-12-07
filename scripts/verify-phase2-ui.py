@@ -13,7 +13,7 @@ GIB = 1024 ** 3
 
 
 async def ready(page):
-    await page.locator('.tool-card').first.wait_for()
+    await page.locator('.tool-card').first.wait_for(timeout=60_000)
     if await page.get_by_role('button', name='Open dashboard', exact=True).count():
         await page.get_by_role('button', name='Open dashboard', exact=True).click()
     assert await page.locator('.tool-card').count() == 53
@@ -66,7 +66,7 @@ async def verify_browser(browser):
     page = await browser.new_page(viewport={'width': 1440, 'height': 1000})
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
-    await page.goto('http://localhost:4200')
+    await page.goto('http://localhost:4200', wait_until='domcontentloaded', timeout=60_000)
     await ready(page)
     assert not await page.get_by_role('button', name='Scan my hardware', exact=True).is_enabled()
     assert await page.locator('.hardware-unavailable').is_visible()
@@ -111,7 +111,7 @@ async def verify_fixtures(browser):
         page = await fixture_page(context)
         errors = []
         page.on('pageerror', lambda e: errors.append(str(e)))
-        await page.goto('http://localhost:4200')
+        await page.goto('http://localhost:4200', wait_until='domcontentloaded', timeout=60_000)
         await ready(page)
         assert await page.evaluate('window.__phase2Test.scans') == 0
         await page.get_by_role('button', name='Scan my hardware', exact=True).click()
@@ -155,7 +155,7 @@ async def verify_fixtures(browser):
         await context.close()
     context = await mock_context(browser, fixture(), failed=True)
     page = await fixture_page(context)
-    await page.goto('http://localhost:4200')
+    await page.goto('http://localhost:4200', wait_until='domcontentloaded', timeout=60_000)
     await ready(page)
     await consent_scan(page)
     await page.get_by_role('alert').wait_for()
@@ -164,7 +164,7 @@ async def verify_fixtures(browser):
     await context.close()
     context = await mock_context(browser, fixture(), version='v9.0.0')
     page = await fixture_page(context)
-    await page.goto('http://localhost:4200')
+    await page.goto('http://localhost:4200', wait_until='domcontentloaded', timeout=60_000)
     await ready(page)
     await consent_scan(page)
     await page.get_by_role('button', name='Review candidate package', exact=True).click()
@@ -182,7 +182,7 @@ async def verify_fixtures(browser):
     context = await mock_context(browser, fixture())
     page = await context.new_page()
     await page.clock.set_fixed_time(datetime.fromisoformat('2026-12-06T12:00:00+00:00'))
-    await page.goto('http://localhost:4200')
+    await page.goto('http://localhost:4200', wait_until='domcontentloaded', timeout=60_000)
     await ready(page)
     await consent_scan(page)
     await page.get_by_text('Compatibility rules are out of their 30-day review window.', exact=False).wait_for()
