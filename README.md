@@ -4,7 +4,13 @@
 
 HubX is a Windows desktop hub for discovering, organizing, and launching open-source tools. Browse a curated catalog, connect applications already on your machine, and choose exactly what to download from official sources—all in the original navy, cyan, and pink interface.
 
-[Download the latest release](https://github.com/xfactor21/HubX/releases/latest) · [Report an issue](https://github.com/xfactor21/HubX/issues)
+[⬇ Download the latest release](https://github.com/xfactor21/HubX/releases/latest) · [Report an issue](https://github.com/xfactor21/HubX/issues) · [planet.X](https://planet-x.co)
+
+> **Honest status:** HubX 3.1.1 executables are **unsigned** and Windows install/upgrade/uninstall have **not yet been verified on a real Windows machine**. Verify `SHA256SUMS.txt` before running. See [Release status](#release-status-311).
+
+## Why HubX?
+
+Open-source tools are scattered across GitHub releases, vendor sites, and forgotten folders. HubX puts discovery, your installed apps, and your local services behind one navy/cyan/pink launch point — with you in control of every download. Nothing installs itself behind your back.
 
 ## What’s inside
 
